@@ -52,6 +52,10 @@ const summaryRowDefinitions = [
 /* Keys used to read and write data in browser localStorage */
 const STORAGE_KEY_BOOKING = "paharnamaBooking";
 const STORAGE_KEY_SELECTED_CAR = "paharnama_selected_car";
+const STORAGE_KEY_SELECTED_PACKAGE = "paharnamaSelectedPackage";
+
+/* Stores the custom theme option added to the Tour Package dropdown when a custom package is active */
+let activeCustomPackageOption = "";
 
 /* Tracks whether the user has submitted the form at least once */
 let hasSubmittedForm = false;
@@ -231,10 +235,13 @@ function validateDestination() {
   return "";
 }
 
-/* Validates Tour Package: one option from the list must be chosen */
+/* Validates Tour Package: one option from the list or active custom package must be chosen */
 function validateTourPackage() {
   const value = document.getElementById("tour-package").value;
-  if (tourPackageOptions.indexOf(value) === -1) {
+  const isReadyPackage = tourPackageOptions.indexOf(value) !== -1;
+  const isCustomPackage = activeCustomPackageOption !== "" && value === activeCustomPackageOption;
+
+  if (!isReadyPackage && !isCustomPackage) {
     return "Please select a tour package.";
   }
   return "";
@@ -502,7 +509,59 @@ function getSavedTransportationCar() {
   return "";
 }
 
-/* Restores saved booking data from localStorage or pre-fills the car from Transportation */
+/* Safely reads the saved tour package selection from localStorage */
+function getSavedSelectedPackage() {
+  try {
+    const rawPackage = localStorage.getItem(STORAGE_KEY_SELECTED_PACKAGE);
+    if (!rawPackage) {
+      return null;
+    }
+
+    const parsedPackage = JSON.parse(rawPackage);
+    if (!parsedPackage || typeof parsedPackage !== "object") {
+      return null;
+    }
+
+    if (parsedPackage.type === "ready" || parsedPackage.type === "custom") {
+      return parsedPackage;
+    }
+  } catch (error) {
+    /* Keep the page working cleanly if stored package JSON is damaged */
+  }
+
+  return null;
+}
+
+/* Shows a blue Bootstrap alert at the top of the form for a ready-made package */
+function showReadyPackageAlert(savedPackage) {
+  const bookingForm = document.getElementById("booking-form");
+  if (!bookingForm) {
+    return;
+  }
+
+  const formattedPrice = Number(savedPackage.price).toLocaleString("en-US");
+  const areasText = Array.isArray(savedPackage.areas)
+    ? savedPackage.areas.join(", ")
+    : String(savedPackage.areas || "");
+
+  const alertBox = document.createElement("div");
+  alertBox.id = "selected-package-alert";
+  alertBox.className = "alert alert-primary mb-4";
+  alertBox.setAttribute("role", "status");
+  alertBox.textContent =
+    "You selected: " +
+    savedPackage.name +
+    ", PKR " +
+    formattedPrice +
+    " for " +
+    savedPackage.days +
+    " days, Areas: " +
+    areasText;
+
+  bookingForm.insertBefore(alertBox, bookingForm.firstChild);
+}
+
+/* Restores saved booking data from localStorage or pre-fills the car and package */
 function loadSavedBookingState() {
   let parsedData = null;
 
@@ -516,6 +575,18 @@ function loadSavedBookingState() {
     parsedData = null;
   }
 
+  /* Rebuild custom theme option before restoring form values so it can be selected */
+  const savedPackage = getSavedSelectedPackage();
+  const tourPackageSelect = document.getElementById("tour-package");
+
+  if (savedPackage && savedPackage.type === "custom" && typeof savedPackage.bookingName === "string" && savedPackage.bookingName.trim() !== "") {
+    activeCustomPackageOption = savedPackage.bookingName.trim();
+    const customOption = document.createElement("option");
+    customOption.value = activeCustomPackageOption;
+    customOption.textContent = activeCustomPackageOption;
+    tourPackageSelect.appendChild(customOption);
+  }
+
   if (parsedData && typeof parsedData === "object") {
     if (typeof parsedData.fullName === "string") {
       document.getElementById("full-name").value = parsedData.fullName;
@@ -526,8 +597,12 @@ function loadSavedBookingState() {
     if (typeof parsedData.destination === "string" && destinationOptions.indexOf(parsedData.destination) !== -1) {
       document.getElementById("destination").value = parsedData.destination;
     }
-    if (typeof parsedData.tourPackage === "string" && tourPackageOptions.indexOf(parsedData.tourPackage) !== -1) {
-      document.getElementById("tour-package").value = parsedData.tourPackage;
+    if (
+      typeof parsedData.tourPackage === "string" &&
+      (tourPackageOptions.indexOf(parsedData.tourPackage) !== -1 ||
+        (activeCustomPackageOption !== "" && parsedData.tourPackage === activeCustomPackageOption))
+    ) {
+      tourPackageSelect.value = parsedData.tourPackage;
     }
     if (typeof parsedData.departureDate === "string") {
       document.getElementById("departure-date").value = parsedData.departureDate;
@@ -541,6 +616,14 @@ function loadSavedBookingState() {
     if (typeof parsedData.transport === "string" && transportOptions.indexOf(parsedData.transport) !== -1) {
       document.getElementById("transport").value = parsedData.transport;
     }
+  }
+
+  /* Apply selected ready-made or customized package from the Tour Packages page */
+  if (savedPackage && savedPackage.type === "ready" && typeof savedPackage.bookingName === "string" && tourPackageOptions.indexOf(savedPackage.bookingName) !== -1) {
+    tourPackageSelect.value = savedPackage.bookingName;
+    showReadyPackageAlert(savedPackage);
+  } else if (savedPackage && savedPackage.type === "custom" && activeCustomPackageOption !== "") {
+    tourPackageSelect.value = activeCustomPackageOption;
   }
 
   /* If Booking has no saved transport, pre-select the car saved from Transportation */

@@ -1,0 +1,244 @@
+/* ==========================================================================
+   PaharNama Tour Packages Page Stylesheet (Page-specific styles only)
+   Error Color:   #c62828
+   Success Color: #2e7d32
+   ========================================================================== */
+
+/* Color variables for error and success messages */
+:root {
+  --package-error-red: #c62828;
+  --package-success-green: #2e7d32;
+}
+
+/* ==========================================================================
+   Our Packages Section (Cards and Dropdowns)
+   ========================================================================== */
+
+/* Vertical spacing around the packages grid */
+.packages-section {
+  padding: 2.5rem 0 3.5rem;
+}
+
+/* Package card container */
+.package-card {
+  background-color: var(--card-white);
+  border: 2px solid var(--light-border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(18, 24, 29, 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.package-card:hover {
+  border-color: var(--sky-blue);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(32, 167, 219, 0.14);
+}
+
+/* Highlighted border and soft tint when a ready-made package is selected */
+.package-card.selected {
+  border-color: var(--sky-blue);
+  background-color: #eef8fd;
+  box-shadow: 0 10px 26px rgba(32, 167, 219, 0.22);
+}
+
+/* Uniform package picture at the top of each card */
+.package-image {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 1.25rem;
+}
+
+/* Package toggle button layout with name and down arrow */
+.package-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+/* Small down arrow inside each package button */
+.package-arrow {
+  display: inline-block;
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+/* Rotate arrow upward while the card dropdown is open */
+.package-toggle-btn[aria-expanded="true"] .package-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown details box inside each package card */
+.package-details-box {
+  background-color: var(--glacier-white);
+  border: 1px solid var(--light-border);
+  border-left: 4px solid var(--evening-blue);
+  border-radius: 10px;
+  padding: 1rem 1.1rem;
+  text-align: left;
+}
+
+/* List of package facts inside the dropdown */
+.package-details-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.package-detail-item {
+  color: var(--body-text);
+  font-size: 0.94rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #e4edf3;
+}
+
+.package-detail-item:last-child {
+  border-bottom: none;
+}
+
+.package-detail-label {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+/* Green confirmation message below the 3 package cards */
+.package-selection-message {
+  color: var(--package-success-green);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 1.75rem;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Customized Packages Section (Form and Messages)
+   ========================================================================== */
+
+/* Vertical spacing around the customize form section */
+.customize-section {
+  padding: 2rem 0 3rem;
+}
+
+/* Keeps the customize form at a clean readable width */
+.customize-wrapper {
+  max-width: 720px;
+}
+
+/* White card container for the customize form */
+.customize-form-card {
+  background-color: var(--card-white);
+  border: 1px solid var(--light-border);
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 6px 18px rgba(18, 24, 29, 0.05);
+}
+
+/* Form labels and text inputs inside the customize card */
+.customize-form-card .form-label {
+  color: var(--heading-color);
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.customize-form-card .form-control {
+  border: 1.5px solid #bfd1dc;
+  border-radius: 8px;
+  padding: 0.72rem 0.9rem;
+  color: var(--deep-blue);
+  font-size: 0.98rem;
+}
+
+.customize-form-card .form-control:focus {
+  border-color: var(--sky-blue);
+  box-shadow: 0 0 0 0.2rem rgba(32, 167, 219, 0.2);
+}
+
+/* Red border for invalid text inputs */
+.customize-form-card .form-control.is-invalid {
+  border-color: var(--package-error-red);
+}
+
+.customize-form-card .form-control.is-invalid:focus {
+  border-color: var(--package-error-red);
+  box-shadow: 0 0 0 0.2rem rgba(198, 40, 40, 0.2);
+}
+
+/* Short hint shown under Areas and Theme inputs */
+.package-hint {
+  color: var(--caption-text);
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0;
+}
+
+/* Red error message under form inputs */
+.package-error-message {
+  color: var(--package-error-red);
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-top: 0.35rem;
+  min-height: 1.2rem;
+}
+
+/* Green success message shown under the Customize button */
+.package-success-message {
+  color: var(--package-success-green);
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 1.15rem;
+}
+
+/* ==========================================================================
+   Bottom Booking Action Section
+   ========================================================================== */
+
+/* Spacing above the footer */
+.booking-cta-section {
+  padding: 1rem 0 4.5rem;
+}
+
+/* Aligns the Booking button and its error message to the right on larger screens */
+.booking-cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+/* Red error message above the Booking button when no package is saved */
+.booking-action-error {
+  color: var(--package-error-red);
+  font-size: 0.94rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-align: right;
+}
+
+/* ==========================================================================
+   Responsive Adjustments for Mobile Screens
+   ========================================================================== */
+
+@media (max-width: 575.98px) {
+  .customize-form-card {
+    padding: 1.35rem;
+  }
+
+  /* Center and stretch the Booking button to full width on phones */
+  .booking-cta-wrapper {
+    align-items: stretch;
+  }
+
+  .booking-action-error {
+    text-align: center;
+  }
+
+  .booking-page-btn {
+    width: 100%;
+  }
+}
