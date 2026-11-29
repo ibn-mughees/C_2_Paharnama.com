@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PaharNama Secure Checkout &amp; Payment — Complete your Northern Pakistan hotel stay, tour package, or transport booking via JazzCash, EasyPaisa, RAAST, or Card.">
+  <title>Checkout &amp; Payment | PaharNama</title>
+
+  <!-- Google Fonts: Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Page-Specific Stylesheet -->
+  <link rel="stylesheet" href="../css/pay.css">
+</head>
+<body>
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" aria-label="PaharNama Home">
+        <img src="../images/long_logo_SVG.svg" alt="PaharNama Logo">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="tourpackage.html" class="nav-link">Tour Packages</a></li>
+          <li class="nav-dropdown" id="locations-dropdown">
+            <div class="dropdown-trigger-group">
+              <a href="location.html" class="nav-link nav-link--dropdown">Locations</a>
+              <button type="button" class="dropdown-chevron-btn" id="locations-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="locations-menu" aria-label="Toggle Locations submenu">
+                <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                  <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+            <ul class="dropdown-menu" id="locations-menu" role="menu">
+              <li role="none"><a href="location.html" role="menuitem">All Locations</a></li>
+              <li role="none"><a href="gilgit.html" role="menuitem">Gilgit</a></li>
+              <li role="none"><a href="skardu.html" role="menuitem">Skardu</a></li>
+              <li role="none"><a href="chitral.html" role="menuitem">Chitral</a></li>
+              <li role="none"><a href="maps.html" role="menuitem">Maps</a></li>
+            </ul>
+          </li>
+          <li><a href="transportation.html" class="nav-link">Transportation</a></li>
+          <li><a href="hotaf.html" class="nav-link">Hotels</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="booking.html" class="btn-book-now">Book Now</a>
+        <button type="button" class="hamburger-btn" id="hamburger-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Accessible Mobile Drawer -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        <li><a href="tourpackage.html" class="mobile-nav-link">Tour Packages</a></li>
+        <li class="mobile-nav-group">
+          <div class="mobile-dropdown-row">
+            <a href="location.html" class="mobile-nav-link">Locations</a>
+            <button type="button" class="mobile-sub-toggle" id="mobile-locations-toggle" aria-expanded="false" aria-controls="mobile-locations-menu" aria-label="Expand Locations links">
+              <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <ul class="mobile-sub-list" id="mobile-locations-menu" hidden>
+            <li><a href="gilgit.html" class="mobile-sub-link">Gilgit</a></li>
+            <li><a href="skardu.html" class="mobile-sub-link">Skardu</a></li>
+            <li><a href="chitral.html" class="mobile-sub-link">Chitral</a></li>
+            <li><a href="maps.html" class="mobile-sub-link">Maps</a></li>
+          </ul>
+        </li>
+        <li><a href="transportation.html" class="mobile-nav-link">Transportation</a></li>
+        <li><a href="hotaf.html" class="mobile-nav-link">Hotels</a></li>
+        <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        <li class="mobile-cta-item"><a href="booking.html" class="btn-book-now mobile-book-btn">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pay-main">
+    <!-- Hero Banner with Breadcrumb & Geometric Mountain Line-Art -->
+    <section class="hero-section" aria-labelledby="payment-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span aria-current="page">Payment</span>
+          </nav>
+
+          <h1 id="payment-heading" class="hero-title">Complete Your Booking</h1>
+          <p class="hero-subtitle">
+            Secure your adventure to Northern Pakistan with encrypted PKR checkout via JazzCash, EasyPaisa, RAAST Bank Transfer, or Card.
+          </p>
+
+          <div class="hero-trust-row">
+            <span class="trust-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3L19 6V11C19 15.8 16 19.6 12 21C8 19.6 5 15.8 5 11V6L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              256-Bit Simulated TLS Checkout
+            </span>
+            <span class="trust-pill">Promo Code: <strong>PAHAR10</strong> (10% Off)</span>
+            <span class="trust-pill">Instant E-Receipt Voucher</span>
+          </div>
+        </div>
+
+        <!-- Geometric Mountain Peak Line-Art SVG -->
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg" class="mountain-line-art">
+            <path d="M18 202L118 68L178 144L258 26L348 152L382 112L410 202H18Z" stroke="#0b78a6" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M118 68L142 128L178 144" stroke="#20a7db" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M258 26L236 102L268 122L254 202" stroke="#20a7db" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M62 144L92 126L120 144L145 128" stroke="#6b7882" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M222 80L248 92L272 78L298 95" stroke="#6b7882" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="348" cy="48" r="18" stroke="#e8833a" stroke-width="2" stroke-dasharray="4 4"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-Step Progress Indicator & Checkout Workspace -->
+    <section class="checkout-section" aria-label="Five-Step Checkout Flow">
+      <div class="container">
+        <!-- Standalone Fallback / Demo Switcher Banner -->
+        <div id="fallback-banner" class="fallback-banner" role="status" hidden>
+          <div class="fallback-banner-info">
+            <span class="fallback-badge">Standalone Demo Mode</span>
+            <p id="fallback-banner-text">
+              Loaded default booking: <strong>Hunza &amp; Skardu 5-Day Explorer Package</strong>. Switch sample bookings anytime to test hotels, tours, or transport.
+            </p>
+          </div>
+          <div class="sample-switcher-group" role="group" aria-label="Switch sample checkout booking">
+            <button type="button" class="sample-btn" data-sample="tour">Tour Package</button>
+            <button type="button" class="sample-btn" data-sample="hotel">Hotel Stay</button>
+            <button type="button" class="sample-btn" data-sample="transport">4x4 Transport</button>
+          </div>
+        </div>
+
+        <!-- Visual 5-Step Progress Indicator -->
+        <nav class="step-progress-bar" aria-label="Checkout Progress">
+          <ol class="step-list" id="step-progress-list">
+            <li class="step-item is-active" data-step="1" aria-current="step">
+              <span class="step-circle">1</span>
+              <span class="step-meta">
+                <span class="step-label">State 1</span>
+                <span class="step-title">Order &amp; Traveller</span>
+              </span>
+            </li>
+            <li class="step-item" data-step="2">
+              <span class="step-circle">2</span>
+              <span class="step-meta">
+                <span class="step-label">State 2</span>
+                <span class="step-title">Payment Method</span>
+              </span>
+            </li>
+            <li class="step-item" data-step="3">
+              <span class="step-circle">3</span>
+              <span class="step-meta">
+                <span class="step-label">State 3</span>
+                <span class="step-title">Payment Details</span>
+              </span>
+            </li>
+            <li class="step-item" data-step="4">
+              <span class="step-circle">4</span>
+              <span class="step-meta">
+                <span class="step-label">State 4</span>
+                <span class="step-title">Verification</span>
+              </span>
+            </li>
+            <li class="step-item" data-step="5">
+              <span class="step-circle">5</span>
+              <span class="step-meta">
+                <span class="step-label">State 5</span>
+                <span class="step-title">E-Receipt</span>
+              </span>
+            </li>
+          </ol>
+        </nav>
+
+        <!-- Main Checkout Two-Column Grid (States 1-4) -->
+        <div class="checkout-layout" id="checkout-workspace">
+          <!-- Left Column: Progressive Vertical Steps 1, 2, 3 & State 4 Overlay -->
+          <div class="checkout-steps-column">
+            <!-- STATE 1: Order Review & Traveller Details -->
+            <section class="step-card is-open" id="state-1-card" aria-labelledby="state-1-heading">
+              <div class="step-card-header">
+                <div class="step-heading-group">
+                  <span class="step-number-pill">1</span>
+                  <div>
+                    <h2 id="state-1-heading" class="step-card-title">Order Review &amp; Traveller Details</h2>
+                    <p class="step-card-subtitle">Verify your trip details and lead traveller identification.</p>
+                  </div>
+                </div>
+                <button type="button" class="btn-edit-step" id="edit-step-1-btn" hidden>Edit</button>
+              </div>
+
+              <!-- Compact Summary (shown when State 1 is completed) -->
+              <div class="step-completed-summary" id="state-1-summary" hidden></div>
+
+              <!-- Active Body -->
+              <div class="step-card-body" id="state-1-body">
+                <!-- Quick Inline Order Review Strip -->
+                <div class="inline-order-review" id="inline-order-review">
+                  <img id="inline-item-img" src="../images/gallery_passu.png" alt="Selected booking preview">
+                  <div class="inline-order-info">
+                    <div class="inline-order-badges">
+                      <span class="item-type-badge" id="inline-item-type">Tour Package</span>
+                      <span class="item-region-text" id="inline-item-region">Hunza &amp; Skardu</span>
+                    </div>
+                    <h3 id="inline-item-name">Hunza &amp; Skardu 5-Day Explorer Package</h3>
+                    <p id="inline-item-formula">PKR 45,000 × 2 guests = PKR 90,000</p>
+                  </div>
+                </div>
+
+                <form id="traveller-form" class="checkout-form" novalidate>
+                  <div class="form-row-two">
+                    <div class="form-field">
+                      <label for="traveller-name">Traveller Full Name <span class="req">*</span></label>
+                      <input type="text" id="traveller-name" name="travellerName" placeholder="e.g., Hamza Tariq" autocomplete="name" required>
+                      <span class="field-error" id="error-traveller-name"></span>
+                    </div>
+
+                    <div class="form-field">
+                      <label for="traveller-email">Email Address <span class="req">*</span></label>
+                      <input type="email" id="traveller-email" name="travellerEmail" placeholder="traveller@example.pk" autocomplete="email" required>
+                      <span class="field-error" id="error-traveller-email"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-row-two">
+                    <div class="form-field">
+                      <div class="label-with-toggle">
+                        <label for="traveller-id-number" id="id-number-label">CNIC Number <span class="req">*</span></label>
+                        <div class="id-type-switch" role="radiogroup" aria-label="Document type">
+                          <label class="mini-radio">
+                            <input type="radio" name="idType" value="cnic" checked>
+                            <span>CNIC</span>
+                          </label>
+                          <label class="mini-radio">
+                            <input type="radio" name="idType" value="passport">
+                            <span>Passport</span>
+                          </label>
+                        </div>
+                      </div>
+                      <input type="text" id="traveller-id-number" name="travellerId" placeholder="35202-1234567-1" maxlength="15" required>
+                      <span class="field-error" id="error-traveller-id"></span>
+                    </div>
+
+                    <div class="form-field">
+                      <label for="traveller-mobile">Pakistani Mobile (11 digits) <span class="req">*</span></label>
+                      <input type="tel" id="traveller-mobile" name="travellerMobile" inputmode="numeric" maxlength="12" placeholder="03XX-XXXXXXX" autocomplete="tel" required>
+                      <span class="field-error" id="error-traveller-mobile"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-row-two">
+                    <div class="form-field">
+                      <label for="traveller-checkin">Check-In / Departure Date <span class="req">*</span></label>
+                      <input type="date" id="traveller-checkin" name="checkinDate" required>
+                      <span class="field-error" id="error-traveller-checkin"></span>
+                    </div>
+
+                    <div class="form-field">
+                      <label for="traveller-notes">Special Requests (Optional)</label>
+                      <input type="text" id="traveller-notes" name="travellerNotes" maxlength="120" placeholder="e.g., Ground floor room, vegetarian meal, airport pickup">
+                    </div>
+                  </div>
+
+                  <div class="step-actions-row step-actions-row--end">
+                    <button type="submit" class="btn-primary-orange" id="continue-to-state-2-btn">
+                      Continue to Payment Method
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <!-- STATE 2: Payment Method Selection -->
+            <section class="step-card is-locked" id="state-2-card" aria-labelledby="state-2-heading">
+              <div class="step-card-header">
+                <div class="step-heading-group">
+                  <span class="step-number-pill">2</span>
+                  <div>
+                    <h2 id="state-2-heading" class="step-card-title">Select Payment Method</h2>
+                    <p class="step-card-subtitle">Choose your preferred Pakistani payment rail.</p>
+                  </div>
+                </div>
+                <button type="button" class="btn-edit-step" id="edit-step-2-btn" hidden>Edit</button>
+              </div>
+
+              <div class="step-completed-summary" id="state-2-summary" hidden></div>
+
+              <div class="step-card-body" id="state-2-body" hidden>
+                <div class="payment-methods-grid" role="radiogroup" aria-label="Pakistani Payment Methods">
+                  <!-- Option 1: JazzCash / EasyPaisa -->
+                  <label class="method-card is-selected" data-method="wallet">
+                    <input type="radio" name="paymentMethod" value="wallet" checked>
+                    <div class="method-card-top">
+                      <span class="method-icon method-icon--wallet" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                          <rect x="6" y="2" width="12" height="20" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                          <path d="M10 18H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <span class="method-badge">Instant</span>
+                    </div>
+                    <strong class="method-name">JazzCash / EasyPaisa Mobile Wallet</strong>
+                    <span class="method-desc">Pay directly using your 11-digit mobile wallet &amp; 4-digit MPIN.</span>
+                  </label>
+
+                  <!-- Option 2: RAAST / Online Bank Transfer -->
+                  <label class="method-card" data-method="raast">
+                    <input type="radio" name="paymentMethod" value="raast">
+                    <div class="method-card-top">
+                      <span class="method-icon method-icon--raast" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                          <path d="M3 10L12 4L21 10H3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                          <path d="M5 10V18M9.5 10V18M14.5 10V18M19 10V18M3 20H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <span class="method-badge">Zero Fee</span>
+                    </div>
+                    <strong class="method-name">RAAST / Online Bank Transfer</strong>
+                    <span class="method-desc">Transfer via HBL, Meezan Bank, UBL, or Bank Alfalah IBAN.</span>
+                  </label>
+
+                  <!-- Option 3: Debit / Credit Card -->
+                  <label class="method-card" data-method="card">
+                    <input type="radio" name="paymentMethod" value="card">
+                    <div class="method-card-top">
+                      <span class="method-icon method-icon--card" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                          <rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                          <path d="M2.5 10H21.5" stroke="currentColor" stroke-width="2"/>
+                          <path d="M6.5 15H11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                      </span>
+                      <span class="method-badge">Visa / MC</span>
+                    </div>
+                    <strong class="method-name">Debit / Credit Card</strong>
+                    <span class="method-desc">Visa &amp; Mastercard issued in Pakistan or internationally.</span>
+                  </label>
+                </div>
+
+                <div class="step-actions-row">
+                  <button type="button" class="btn-secondary-ghost" id="back-to-state-1-btn">Back</button>
+                  <button type="button" class="btn-primary-orange" id="continue-to-state-3-btn">
+                    Continue to Payment Details
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <!-- STATE 3: Dynamic Payment Details Entry -->
+            <section class="step-card is-locked" id="state-3-card" aria-labelledby="state-3-heading">
+              <div class="step-card-header">
+                <div class="step-heading-group">
+                  <span class="step-number-pill">3</span>
+                  <div>
+                    <h2 id="state-3-heading" class="step-card-title">Enter Payment Details</h2>
+                    <p class="step-card-subtitle" id="state-3-subtitle">Complete your selected Pakistani payment method details.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="step-card-body" id="state-3-body" hidden>
+                <form id="payment-details-form" class="checkout-form" novalidate>
+                  <!-- Method Panel A: JazzCash / EasyPaisa -->
+                  <div class="method-pane" id="pane-wallet">
+                    <div class="sub-wallet-row" role="radiogroup" aria-label="Choose mobile wallet provider">
+                      <label class="sub-wallet-pill">
+                        <input type="radio" name="walletProvider" value="JazzCash" checked>
+                        <span>JazzCash</span>
+                      </label>
+                      <label class="sub-wallet-pill">
+                        <input type="radio" name="walletProvider" value="EasyPaisa">
+                        <span>EasyPaisa</span>
+                      </label>
+                      <button type="button" class="btn-prefill-mobile" id="use-traveller-mobile-btn">
+                        Use Traveller Mobile
+                      </button>
+                    </div>
+
+                    <div class="form-row-two">
+                      <div class="form-field">
+                        <label for="wallet-mobile">Wallet Mobile Number (11 digits) <span class="req">*</span></label>
+                        <input type="tel" id="wallet-mobile" name="walletMobile" inputmode="numeric" maxlength="12" placeholder="03XX-XXXXXXX">
+                        <span class="field-error" id="error-wallet-mobile"></span>
+                      </div>
+
+                      <div class="form-field">
+                        <label for="wallet-mpin">4-Digit Wallet MPIN <span class="req">*</span></label>
+                        <input type="password" id="wallet-mpin" name="walletMpin" inputmode="numeric" maxlength="4" placeholder="••••">
+                        <span class="field-error" id="error-wallet-mpin"></span>
+                      </div>
+                    </div>
+
+                    <div class="demo-hint-box">
+                      <strong>Demo Gateway Note:</strong> Enter any 11-digit Pakistani mobile number and any 4-digit MPIN (e.g., <code>1234</code>). No real wallet debit occurs.
+                    </div>
+                  </div>
+
+                  <!-- Method Panel B: RAAST / Online Bank Transfer -->
+                  <div class="method-pane" id="pane-raast" hidden>
+                    <div class="raast-iban-box">
+                      <div class="raast-iban-meta">
+                        <span class="raast-label">PaharNama Official RAAST / IBAN Account</span>
+                        <strong class="raast-title">PaharNama Tours (Pvt) Ltd — Meezan Bank</strong>
+                        <code class="raast-iban-code" id="paharnama-iban">PK36MEZN0002810104829104</code>
+                      </div>
+                      <button type="button" class="btn-outline-blue btn-copy-iban" id="copy-iban-btn">
+                        Copy IBAN
+                      </button>
+                    </div>
+
+                    <div class="form-row-two">
+                      <div class="form-field">
+                        <label for="raast-bank">Your Sending Bank <span class="req">*</span></label>
+                        <select id="raast-bank" name="raastBank">
+                          <option value="">Select bank</option>
+                          <option value="HBL (Habib Bank Limited)">HBL (Habib Bank Limited)</option>
+                          <option value="Meezan Bank">Meezan Bank</option>
+                          <option value="UBL (United Bank Limited)">UBL (United Bank Limited)</option>
+                          <option value="Bank Alfalah">Bank Alfalah</option>
+                          <option value="MCB Bank">MCB Bank</option>
+                          <option value="SadaPay / NayaPay">SadaPay / NayaPay</option>
+                        </select>
+                        <span class="field-error" id="error-raast-bank"></span>
+                      </div>
+
+                      <div class="form-field">
+                        <label for="raast-ref">Transaction Reference ID (TID) <span class="req">*</span></label>
+                        <input type="text" id="raast-ref" name="raastRef" maxlength="24" placeholder="e.g., RAAST-849201">
+                        <span class="field-error" id="error-raast-ref"></span>
+                      </div>
+                    </div>
+
+                    <div class="demo-hint-box">
+                      <strong>RAAST Instructions:</strong> Transfer the exact PKR total to the IBAN above via your banking app, then enter your Transaction Reference ID (at least 6 characters).
+                    </div>
+                  </div>
+
+                  <!-- Method Panel C: Debit / Credit Card -->
+                  <div class="method-pane" id="pane-card" hidden>
+                    <div class="sub-wallet-row" role="radiogroup" aria-label="Select card type">
+                      <label class="sub-wallet-pill">
+                        <input type="radio" name="cardKind" value="Debit Card" checked>
+                        <span>Debit Card</span>
+                      </label>
+                      <label class="sub-wallet-pill">
+                        <input type="radio" name="cardKind" value="Credit Card">
+                        <span>Credit Card</span>
+                      </label>
+                      <span class="card-network-badge" id="card-network-badge">Visa / Mastercard</span>
+                    </div>
+
+                    <div class="form-row-two">
+                      <div class="form-field">
+                        <label for="card-holder">Cardholder Name <span class="req">*</span></label>
+                        <input type="text" id="card-holder" name="cardHolder" placeholder="Name printed on card">
+                        <span class="field-error" id="error-card-holder"></span>
+                      </div>
+
+                      <div class="form-field">
+                        <label for="card-number">Card Number (16 digits) <span class="req">*</span></label>
+                        <input type="text" id="card-number" name="cardNumber" inputmode="numeric" maxlength="19" placeholder="4532 •••• •••• 4242">
+                        <span class="field-error" id="error-card-number"></span>
+                      </div>
+                    </div>
+
+                    <div class="form-row-two">
+                      <div class="form-field">
+                        <label for="card-expiry">Expiry Date (MM/YY) <span class="req">*</span></label>
+                        <input type="text" id="card-expiry" name="cardExpiry" inputmode="numeric" maxlength="5" placeholder="08/28">
+                        <span class="field-error" id="error-card-expiry"></span>
+                      </div>
+
+                      <div class="form-field">
+                        <label for="card-cvv">CVV / CVC <span class="req">*</span></label>
+                        <input type="password" id="card-cvv" name="cardCvv" inputmode="numeric" maxlength="4" placeholder="123">
+                        <span class="field-error" id="error-card-cvv"></span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Terms & Booking Policy Agreement -->
+                  <div class="form-field terms-field" id="terms-field">
+                    <label class="terms-check">
+                      <input type="checkbox" id="accept-terms-checkbox">
+                      <span>I agree to the PaharNama Booking Terms, 5% Government Tourism Tax, and property cancellation policy.</span>
+                    </label>
+                    <span class="field-error" id="error-terms"></span>
+                  </div>
+
+                  <div class="step-actions-row">
+                    <button type="button" class="btn-secondary-ghost" id="back-to-state-2-btn">Back</button>
+                    <button type="submit" class="btn-primary-orange btn-pay-now" id="confirm-payment-btn">
+                      Pay PKR 0 Now
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <!-- STATE 4: Processing & Verification Overlay/Card -->
+            <section class="step-card processing-card" id="state-4-card" aria-labelledby="state-4-heading" aria-live="polite" hidden>
+              <div class="processing-inner">
+                <div class="spinner-ring" aria-hidden="true"></div>
+                <span class="processing-eyebrow">State 4 — Gateway Verification</span>
+                <h2 id="state-4-heading" class="processing-title">Verifying transaction with Pakistani payment gateway...</h2>
+                <p id="processing-substatus" class="processing-substatus">
+                  Establishing secure handshake and validating PKR settlement...
+                </p>
+                <div class="processing-progress-track" aria-hidden="true">
+                  <div class="processing-progress-fill" id="processing-progress-fill"></div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Sticky Booking Summary Sidebar -->
+          <aside class="summary-sidebar" id="booking-summary-sidebar" aria-labelledby="summary-heading">
+            <div class="summary-card">
+              <div class="summary-header-row">
+                <h2 id="summary-heading" class="summary-title">Booking Summary</h2>
+                <button type="button" class="summary-demo-toggle" id="toggle-demo-switcher-btn">
+                  Switch Sample
+                </button>
+              </div>
+
+              <div class="summary-item-preview">
+                <div class="summary-media">
+                  <img id="summary-img" src="../images/gallery_passu.png" alt="Booking item preview">
+                  <span class="summary-type-pill" id="summary-item-type">Tour Package</span>
+                </div>
+                <div class="summary-item-text">
+                  <span class="summary-region" id="summary-region">Hunza &amp; Skardu</span>
+                  <h3 class="summary-item-name" id="summary-name">Hunza &amp; Skardu 5-Day Explorer Package</h3>
+                  <p class="summary-item-sub" id="summary-submeta">5 Days / 4 Nights · Guided Expedition</p>
+                </div>
+              </div>
+
+              <!-- Editable Quantity & Guest Controls -->
+              <div class="summary-editors">
+                <div class="summary-editor-field" id="summary-units-group">
+                  <label for="summary-units-input" id="summary-units-label">Nights</label>
+                  <div class="stepper-control">
+                    <button type="button" class="stepper-btn" id="units-dec-btn" aria-label="Decrease quantity">−</button>
+                    <input type="number" id="summary-units-input" min="1" max="14" value="1">
+                    <button type="button" class="stepper-btn" id="units-inc-btn" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+
+                <div class="summary-editor-field">
+                  <label for="summary-guests-input">Guests</label>
+                  <div class="stepper-control">
+                    <button type="button" class="stepper-btn" id="guests-dec-btn" aria-label="Decrease guests">−</button>
+                    <input type="number" id="summary-guests-input" min="1" max="12" value="2">
+                    <button type="button" class="stepper-btn" id="guests-inc-btn" aria-label="Increase guests">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Promo Code Box -->
+              <div class="promo-box">
+                <label for="promo-code-input" class="promo-label">Promo Code</label>
+                <div class="promo-input-row">
+                  <input type="text" id="promo-code-input" placeholder="Try PAHAR10" autocomplete="off">
+                  <button type="button" class="btn-outline-blue btn-apply-promo" id="apply-promo-btn">Apply</button>
+                </div>
+                <p id="promo-feedback" class="promo-feedback" aria-live="polite"></p>
+              </div>
+
+              <!-- Itemized PKR Breakdown -->
+              <dl class="price-breakdown">
+                <div class="price-row">
+                  <dt id="breakdown-base-label">Base Rate (PKR 45,000 × 2 guests)</dt>
+                  <dd id="breakdown-base-amount">PKR 90,000</dd>
+                </div>
+                <div class="price-row price-row--discount" id="breakdown-discount-row" hidden>
+                  <dt>Promo Discount (PAHAR10 — 10%)</dt>
+                  <dd id="breakdown-discount-amount">- PKR 9,000</dd>
+                </div>
+                <div class="price-row">
+                  <dt>Gov. Tourism Tax (5%)</dt>
+                  <dd id="breakdown-tax-amount">PKR 4,500</dd>
+                </div>
+                <div class="price-row price-row--total">
+                  <dt>Grand Total (PKR)</dt>
+                  <dd id="breakdown-grand-total">PKR 94,500</dd>
+                </div>
+              </dl>
+
+              <p class="summary-footnote">
+                All prices in Pakistani Rupees (PKR). Tax is calculated on net subtotal after any promo code discount.
+              </p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- STATE 5: Confirmed E-Receipt & Booking Voucher -->
+        <section class="receipt-section" id="state-5-card" aria-labelledby="receipt-heading" hidden>
+          <div class="receipt-card" id="printable-receipt">
+            <div class="receipt-banner">
+              <div class="receipt-status-group">
+                <span class="receipt-check-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="#1f8a5b"/>
+                    <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="receipt-confirmed-pill">Payment Confirmed</span>
+                  <h2 id="receipt-heading" class="receipt-title">Official PaharNama Booking Voucher</h2>
+                </div>
+              </div>
+
+              <div class="receipt-ref-box">
+                <span class="ref-caption">Booking Reference ID</span>
+                <strong id="receipt-ref-id" class="ref-code">#PAHAR-PAY-0000</strong>
+              </div>
+            </div>
+
+            <div class="receipt-meta-strip">
+              <div>
+                <span class="meta-label">Issued Timestamp</span>
+                <strong id="receipt-timestamp" class="meta-value">—</strong>
+              </div>
+              <div>
+                <span class="meta-label">Payment Method</span>
+                <strong id="receipt-method" class="meta-value">—</strong>
+              </div>
+              <div>
+                <span class="meta-label">Total Paid</span>
+                <strong id="receipt-paid-total" class="meta-value meta-value--highlight">PKR 0</strong>
+              </div>
+            </div>
+
+            <div class="receipt-details-grid">
+              <div class="receipt-panel">
+                <h3>Traveller Information</h3>
+                <dl class="receipt-dl">
+                  <div><dt>Full Name</dt><dd id="rcpt-traveller-name">—</dd></div>
+                  <div><dt>ID / Document</dt><dd id="rcpt-traveller-id">—</dd></div>
+                  <div><dt>Mobile</dt><dd id="rcpt-traveller-mobile">—</dd></div>
+                  <div><dt>Email</dt><dd id="rcpt-traveller-email">—</dd></div>
+                  <div><dt>Check-In / Date</dt><dd id="rcpt-traveller-checkin">—</dd></div>
+                </dl>
+              </div>
+
+              <div class="receipt-panel">
+                <h3>Booking Particulars</h3>
+                <dl class="receipt-dl">
+                  <div><dt>Booking Item</dt><dd id="rcpt-item-name">—</dd></div>
+                  <div><dt>Category &amp; Region</dt><dd id="rcpt-item-region">—</dd></div>
+                  <div><dt>Duration / Units</dt><dd id="rcpt-item-units">—</dd></div>
+                  <div><dt>Guests</dt><dd id="rcpt-item-guests">—</dd></div>
+                  <div><dt>Special Notes</dt><dd id="rcpt-item-notes">None</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="receipt-breakdown-box">
+              <h3>Itemized Payment Summary (PKR)</h3>
+              <dl class="price-breakdown">
+                <div class="price-row">
+                  <dt id="rcpt-base-label">Base Charges</dt>
+                  <dd id="rcpt-base-amount">PKR 0</dd>
+                </div>
+                <div class="price-row price-row--discount" id="rcpt-discount-row" hidden>
+                  <dt>Promo Discount (PAHAR10 — 10%)</dt>
+                  <dd id="rcpt-discount-amount">- PKR 0</dd>
+                </div>
+                <div class="price-row">
+                  <dt>Government Tourism Tax (5%)</dt>
+                  <dd id="rcpt-tax-amount">PKR 0</dd>
+                </div>
+                <div class="price-row price-row--total">
+                  <dt>Total Paid (PKR)</dt>
+                  <dd id="rcpt-total-amount">PKR 0</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="receipt-actions-bar">
+              <button type="button" class="btn-primary-orange" id="print-receipt-btn">
+                Print / Save Receipt
+              </button>
+              <button type="button" class="btn-outline-blue" id="download-json-btn">
+                Download JSON Receipt
+              </button>
+              <a href="hotaf.html" class="btn-secondary-ghost">
+                Book Another Stay
+              </a>
+              <button type="button" class="btn-secondary-ghost" id="start-new-checkout-btn">
+                New Demo Checkout
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Saved Receipts History (localStorage: paharnama_receipts) -->
+        <section class="history-section" aria-labelledby="history-heading">
+          <div class="history-card">
+            <div class="history-header">
+              <div>
+                <h2 id="history-heading" class="history-title">Saved E-Receipts History</h2>
+                <p class="history-subtitle">Completed transactions persisted locally in your browser (<code>paharnama_receipts</code>).</p>
+              </div>
+              <span class="history-count-pill" id="receipts-count-pill">0</span>
+            </div>
+
+            <div id="receipts-history-list" class="receipts-history-list">
+              <!-- Populated dynamically by js/pay.js -->
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="pay-toast" class="pay-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Static Site Footer -->
+  <footer class="site-footer">
+    <!-- Mountain Ridge Silhouette matching PaharNama_FooterSVG.svg -->
+    <div class="footer-ridge" aria-hidden="true">
+      <svg viewBox="0 0 1440 58" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="1440" height="58" fill="#e4f0f7"/>
+        <path d="M0,58 L0,39 L120,20 L200,34 L330,6 L430,30 L560,14 L700,36 L820,10 L940,32 L1080,16 L1200,34 L1320,12 L1440,30 L1440,58 Z" fill="#12181d"/>
+      </svg>
+    </div>
+
+    <div class="footer-body">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="footer-logo-link" aria-label="PaharNama Home">
+            <img src="../images/high_contrast_logo_SVG.svg" alt="PaharNama High Contrast Emblem" class="footer-logo-img">
+          </a>
+          <p class="footer-tagline">Your guide to the mountains of northern Pakistan.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">EXPLORE</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="tourpackage.html">Tour Packages</a></li>
+            <li><a href="gallery.html">Travellers Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">DESTINATIONS</h3>
+          <ul class="footer-links">
+            <li><a href="gilgit.html">Gilgit</a></li>
+            <li><a href="skardu.html">Skardu</a></li>
+            <li><a href="chitral.html">Chitral</a></li>
+            <li><a href="maps.html">Maps</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">PLAN YOUR TRIP</h3>
+          <ul class="footer-links">
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="transportation.html">Transportation</a></li>
+            <li><a href="hotaf.html">Hotels &amp; Affiliation</a></li>
+            <li><a href="visa.html">Visa Guidelines</a></li>
+            <li><a href="pay.html" aria-current="page">Payment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">CONTACT</h3>
+          <ul class="footer-links footer-contact-list">
+            <li><a href="tel:+9231337283">+92 313 37283</a></li>
+            <li><a href="mailto:support@paharnama.pk">support@paharnama.pk</a></li>
+            <li><a href="contact.html">FAST University, H-11, Islamabad, Pakistan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; 2026 PaharNama. All rights reserved.</p>
+        <p class="footer-ai-disclosure">Images on this website were generated using Gemini.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page-Specific JavaScript -->
+  <script src="../js/pay.js"></script>
+</body>
+</html>
