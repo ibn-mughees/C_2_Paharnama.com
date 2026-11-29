@@ -1,1 +1,0 @@
-# C_2_Paharnama.com
