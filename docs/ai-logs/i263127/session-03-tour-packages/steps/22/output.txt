@@ -1,0 +1,38 @@
+Command exited with code 1.
+
+Command output:
+ M js/booking.js
+?? css/tour-packages.css
+?? images/birthday_tourpackages_nabeeha.png
+?? images/fieldtrip_tourpackages_nabeeha.png
+?? images/wedding_tourpackages_nabeeha.png
+?? js/tour-packages.js
+?? pages/tour-packages.html
+Program 'python.exe' failed to run: The file cannot be accessed 
+by the systemAt line:1 char:223
++ ... = $OutputEncoding } catch {}; git status -s; python 
+--version; node - ...
++                                                  
+~~~~~~~~~~~~~~~~.
+At line:1 char:223
++ ... = $OutputEncoding } catch {}; git status -s; python 
+--version; node - ...
++                                                  
+~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], Appl 
+   icationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+node : The term 'node' is not recognized as the name of a 
+cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that 
+the path is correct and try again.
+At line:1 char:241
++ ... putEncoding } catch {}; git status -s; python --version; 
+node --versi ...
++                                                              
+~~~~
+    + CategoryInfo          : ObjectNotFound: (node:String) [], 
+    CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

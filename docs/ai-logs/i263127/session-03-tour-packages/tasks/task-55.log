@@ -1,0 +1,17 @@
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\docs\ai-logs\26i-3117\session-01.md:39:- **`js/gallery.js`**: Modular Vanilla JS managing 8 curated Northern Pakistan entries (`Hunza`, `Skardu`, `Swat`, `Fairy Meadows`, `Gilgit`, `Chitral`), live pill counts, search & 4 sort modes (`Most Liked`, `Newest First`, `Oldest First`, `Random`), `localStorage` persistence for likes (`paharnama_gallery_likes`), user submissions (`paharnama_gallery_submissions`), and destination handoff (`paharnama_hotel_filter_region`).
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:16:  const VALLEYS = ['All', 'Hunza', 'Skardu', 'Swat', 'Fairy Meadows', 'Gilgit', 'Chitral'];
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:22:      valley: 'Hunza',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:29:        'We pulled over near Passu Glacier just before sunset as the granite spires turned molten gold above the turquoise Hunza River. Even in late October, the crisp Karakoram wind made hot apricot chai from a roadside stall taste unforgettable.'
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:34:      valley: 'Hunza',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\home.js:8:    trip: 'Hunza & Skardu',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\transportation.js:63:    id: "hunza",
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\transportation.js:64:    name: "Hunza",
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\booking.html:58:                <li><a class="dropdown-item" href="locations.html#hunza">Hunza</a></li>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:6:  <meta name="description" content="PaharNama Travellers Gallery — Explore authentic photos and travel stories from Hunza, Skardu, Swat, Fairy Meadows, Gilgit, and Chitral.">
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:204:          <span id="story-modal-badge" class="location-badge">Hunza</span>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:259:              <option value="Hunza">Hunza</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:293:              <option value="../images/gallery_passu.png">Hunza — Passu Cones Golden Hour</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:294:              <option value="../images/gallery_altit.png">Hunza — Altit Fort Apricot Blossoms</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gilgit.html:102:            <p class="tab-lead">Gateway to Hunza, Naltar and Fairy Meadows.</p>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\tour-packages.html:58:                <li><a class="dropdown-item" href="locations.html#hunza">Hunza</a></li>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\transportation.html:57:                <li><a class="dropdown-item" href="locations.html#hunza">Hunza</a></li>

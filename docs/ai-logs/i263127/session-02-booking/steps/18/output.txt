@@ -1,0 +1,12 @@
+Created At: 2026-11-28T12:58:11+05:00
+Completed At: 2026-11-28T12:58:27+05:00
+Command exited with code 0.
+
+Command output:
+Header match (no active link): True
+Footer exact match: True
+Has inline JS: False
+Has lorem ipsum: False
+Img count: 2, Missing alt: False
+Found browser: C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+Found browser: C:\Program Files\Google\Chrome\Application\chrome.exe
