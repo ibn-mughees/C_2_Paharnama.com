@@ -170,7 +170,7 @@
   • Headless Edge could not render screenshots/DOM in this sandbox environment, so please open         
   pages/transportation.html in your browser to visually confirm the layout and interactive fare        
   calculator.                                                                                          
-
+# PROMPT 2
 ────────────────────────────────────────────────────────────
 > I am a beginner student and I need to explain every line of this code in my viva. Please keep the code
   very simple and easy to read, and write a short plain-English comment above every function and every
@@ -214,6 +214,8 @@
   - It must work with the keyboard, show the open or closed state with aria-expanded, and have a visible
   focus outline.
   - Keep all my existing colours and the Montserrat font.
+
+# RESPONSE
 
 ○ Thought for 37.4s (Working directory state needs verification to ensure only the intended target fi...)
 ● Ran (Get-ChildItem -Path "images" -Name)
