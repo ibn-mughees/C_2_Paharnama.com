@@ -1,327 +1,386 @@
-/* ═══════════════════════════════════════════════════════════
-   Paharnama – Premium Location Cards
-   ═══════════════════════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
 
-/* ── Card wrapper ───────────────────────────────────────── */
-.loc-card {
-  background: #ffffff;
-  border: none;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.09);
-  transition: transform 0.32s ease, box-shadow 0.32s ease;
+/* ========================================================
+   Theme Specifications from Theme.psd
+   - Font Family: Montserrat
+   - Primary Color (Sky Blue): #20a7db
+   - Primary Undertone (Evening Blue): #0b78a6
+   - Secondary Color (Glacier White): #f4f9fc
+   - Tertiary Color (Deep Blue): #12181d
+   - Buttons (Sunrise Orange): #e8833a (Hover: #d2722c)
+   - Button Text: Glacier White (#f4f9fc)
+   - Headings H1: #12181d
+   - Headings H2/H3: #35414a
+   - Main Body: #4a5560
+   - Captions & Subtle text: #6b7882
+   ======================================================== */
+
+:root {
+  --primary-sky-blue: #20a7db;
+  --primary-evening-blue: #0b78a6;
+  --secondary-glacier-white: #f4f9fc;
+  --tertiary-deep-blue: #12181d;
+  --sunrise-orange: #e8833a;
+  --sunrise-orange-hover: #d2722c;
+  --heading-h1: #12181d;
+  --heading-h2-h3: #35414a;
+  --main-body: #4a5560;
+  --caption-text: #6b7882;
+  --soft-border: #e2e8f0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--main-body);
+  background-color: var(--secondary-glacier-white);
+  margin: 0;
   display: flex;
   flex-direction: column;
-  height: 100%;
+  min-height: 100vh;
 }
 
-.loc-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
-}
-
-/* ── Image area ─────────────────────────────────────────── */
-.loc-card__img-wrap {
-  position: relative;
-  width: 100%;
-  height: 220px;
-  overflow: hidden;
-  flex-shrink: 0;
-}
-
-.loc-card__img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.45s ease;
-  display: block;
-}
-
-.loc-card:hover .loc-card__img {
-  transform: scale(1.07);
-}
-
-/* ── Image overlay tags ─────────────────────────────────── */
-.loc-tag {
-  position: absolute;
+h1, .h1 {
+  color: var(--heading-h1) !important;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
-  padding: 5px 13px;
-  border-radius: 50px;
-  line-height: 1;
-  pointer-events: none;
-  backdrop-filter: blur(4px);
+  font-weight: 800;
 }
 
-/* Tag1 – always bottom-left of image (blue) */
-.loc-tag--bottom-left {
-  bottom: 14px;
-  left: 14px;
-  background: rgba(32, 167, 219, 0.88);
-  color: #ffffff;
-}
-
-/* Tag2 – always top-right of image (colour from data) */
-.loc-tag--top-right {
-  top: 14px;
-  right: 14px;
-}
-
-.loc-tag--orange {
-  background: rgba(232, 131, 58, 0.92);
-  color: #ffffff;
-}
-
-.loc-tag--blue-solid {
-  background: rgba(32, 167, 219, 0.88);
-  color: #ffffff;
-}
-
-/* ── Card body ──────────────────────────────────────────── */
-.loc-card__body {
-  padding: 22px 20px 26px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  flex: 1;
-}
-
-/* Title — H3 level: #35414a per style guide */
-.loc-card__title {
+h2, .h2, h3, .h3 {
+  color: var(--heading-h2-h3) !important;
   font-family: 'Montserrat', sans-serif;
   font-weight: 700;
-  font-size: 1.1rem;
-  color: #35414a;
-  margin-bottom: 6px;
-  line-height: 1.3;
 }
 
-/* Subtext — Main Body: #4a5560 */
-.loc-card__subtext {
+.caption-text, .text-caption {
+  color: var(--caption-text) !important;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Navbar & Header Navigation */
+.header-section {
+  background-color: #ffffff;
+  z-index: 1030;
+}
+
+.brand-logo {
+  transition: transform 0.2s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.02);
+}
+
+.navbar-nav {
+  gap: 0.25rem;
+}
+
+.nav-link {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.875rem;
-  color: #4a5560;
   font-weight: 500;
-  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: #4a5560 !important; /* Dark grey by default */
+  padding: 0.5rem 0.75rem !important;
+  position: relative;
+  transition: color 0.3s ease;
+  text-decoration: none;
 }
 
-/* Stars row */
-.loc-card__stars {
+/* Hover and Active Underline in Sky Blue (#20a7db) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0.75rem;
+  right: 0.75rem;
+  height: 2.5px;
+  background-color: var(--primary-sky-blue); /* #20a7db */
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary-sky-blue) !important; /* Turns Sky Blue on hover */
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Currently active page link permanently Sky Blue with underline */
+.nav-link.active {
+  color: var(--primary-sky-blue) !important;
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.btn-book-now {
+  border-radius: 8px !important;
+  padding: 0.5rem 1.4rem;
+}
+
+/* Buttons: Sunrise Orange (#e8833a) with Glacier White (#f4f9fc) text */
+.btn-sunrise {
+  background-color: var(--sunrise-orange) !important;
+  color: var(--secondary-glacier-white) !important;
+  border: 1px solid var(--sunrise-orange);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+}
+
+.btn-sunrise:hover {
+  background-color: var(--sunrise-orange-hover) !important;
+  border-color: var(--sunrise-orange-hover);
+  color: var(--secondary-glacier-white) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(232, 131, 58, 0.25);
+}
+
+.btn-send-message {
+  border-radius: 8px !important;
+  padding: 0.85rem 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* Background & Cards */
+.bg-icy-blue {
+  background-color: var(--secondary-glacier-white);
+}
+
+.contact-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(18, 24, 29, 0.05);
+  border: 1px solid var(--soft-border);
+}
+
+/* Form Inputs Styling */
+.form-label {
+  color: var(--heading-h2-h3);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-control, .form-select {
+  background-color: #ffffff;
+  border: 1px solid var(--soft-border);
+  color: var(--main-body);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control::placeholder {
+  color: var(--caption-text);
+  opacity: 0.8;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: #ffffff;
+  border-color: var(--primary-sky-blue);
+  color: var(--heading-h1);
+  box-shadow: 0 0 0 0.25rem rgba(32, 167, 219, 0.2);
+}
+
+.form-control.is-invalid, .form-select.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+.error-message {
+  font-size: 0.825rem;
+  font-weight: 500;
+  color: #dc3545;
+}
+
+/* Info Card Elements */
+.info-icon-wrapper {
+  color: var(--primary-sky-blue);
+  font-size: 1.6rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  margin-bottom: 20px;
 }
 
-.loc-card__star-icons {
-  color: #f5c518;
-  font-size: 1rem;
-  letter-spacing: 1.5px;
-  line-height: 1;
-}
-
-/* Rating number — Caption level: #6b7882 */
-.loc-card__rating-num {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.875rem;
+.info-label {
+  color: var(--caption-text);
+  font-size: 0.75rem;
   font-weight: 700;
-  color: #6b7882;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
-/* ── View Details button — Sunrise Orange #e8833a / Glacier White text ── */
-.loc-card__btn {
+.info-value {
+  color: var(--heading-h2-h3);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.info-value a {
+  color: var(--heading-h2-h3);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.info-value a:hover {
+  color: var(--primary-sky-blue);
+}
+
+.whatsapp-note {
+  background-color: var(--secondary-glacier-white);
+  border: 1px dashed var(--primary-sky-blue);
+  color: var(--primary-evening-blue);
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 0.825rem;
+  font-weight: 600;
+}
+
+/* FAQ Accordion Styling */
+.accordion-item {
+  border: 1px solid var(--soft-border);
+  border-radius: 8px !important;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+}
+
+.accordion-button {
+  background-color: #ffffff !important;
+  color: var(--heading-h2-h3) !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(--secondary-glacier-white) !important;
+  color: var(--primary-sky-blue) !important;
+  border-bottom: 1px solid var(--soft-border);
+}
+
+.accordion-button:focus {
+  border-color: var(--primary-sky-blue);
+  box-shadow: 0 0 0 0.2rem rgba(32, 167, 219, 0.2) !important;
+}
+
+.accordion-body {
+  color: var(--main-body);
+  background-color: #ffffff;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Mountain Zigzag Divider Section */
+.footer-zigzag-divider {
+  width: 100%;
+  line-height: 0;
+  margin: 0;
+  padding: 0;
+  background-color: var(--secondary-glacier-white); /* #f4f9fc matches page background */
+  overflow: hidden;
+}
+
+.zigzag-divider-svg {
   display: block;
   width: 100%;
-  background-color: #e8833a;
-  color: #f4f9fc !important;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.9rem;
-  font-weight: 700;
-  text-align: center;
-  padding: 12px 20px;
-  border-radius: 12px;
-  text-decoration: none;
-  border: none;
-  margin-top: auto;
-  letter-spacing: 0.3px;
-  transition: background-color 0.25s ease,
-              transform 0.2s ease,
-              box-shadow 0.25s ease;
+  height: 48px;
+  min-height: 35px;
 }
 
-.loc-card__btn:hover {
-  background-color: #0b78a6;   /* Evening Blue on hover */
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(11, 120, 166, 0.38);
-  color: #f4f9fc !important;
-}
-
-.loc-card__btn:active {
-  transform: translateY(0);
-  box-shadow: none;
-}
-
-
-/* ═══════════════════════════════════════════════════════════
-   Paharnama – Footer
-   ═══════════════════════════════════════════════════════════ */
-
-/* ── Wrapper ────────────────────────────────────────────── */
-.site-footer {
+/* Footer Section - Exactly Deep Blue (#12181d) */
+.theme-footer {
+  position: relative;
   background-color: #12181d;
-  /* Mountain / zigzag clip-path on the top edge */
-  clip-path: polygon(
-    0%    8%,
-    4%    2%,
-    8%    8%,
-    12%   1%,
-    16%   8%,
-    20%   3%,
-    24%   8%,
-    28%   0%,
-    32%   8%,
-    36%   2%,
-    40%   8%,
-    44%   1%,
-    48%   8%,
-    52%   3%,
-    56%   8%,
-    60%   0%,
-    64%   8%,
-    68%   2%,
-    72%   8%,
-    76%   1%,
-    80%   8%,
-    84%   3%,
-    88%   8%,
-    92%   0%,
-    96%   8%,
-    100%  3%,
-    100% 100%,
-    0%   100%
-  );
-  /* Extra top padding to clear the tallest mountain peak */
-  padding-top: 90px;
-  margin-top: -2px; /* close any sub-pixel gap from the section above */
+  color: #c9d6de;
+  margin: 0;
+  padding: 0;
 }
 
-/* ── 4-column grid ──────────────────────────────────────── */
-.footer-grid {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.4fr;
-  gap: 48px 32px;
-  padding-bottom: 48px;
-}
-
-@media (max-width: 991.98px) {
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 36px 28px;
-  }
-}
-
-@media (max-width: 575.98px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-}
-
-/* ── Brand column ───────────────────────────────────────── */
-.footer-logo {
-  display: inline-block;
-  margin-bottom: 14px;
-  text-decoration: none;
-}
-
-.footer-logo-img {
-  height: 52px;
-  width: auto;
-  display: block;
-  /* slight brightness boost so the logo pops on the dark footer */
-  filter: brightness(1.1);
+.footer-inner-content {
+  padding-top: 3.5rem;
+  background-color: #12181d;
 }
 
 .footer-tagline {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.875rem;
-  color: #8fa3b1;
+  color: #c9d6de;
+  font-size: 1.05rem;
+  line-height: 1.45;
   font-weight: 400;
-  line-height: 1.65;
-  margin: 0;
-  max-width: 240px;
+  margin-bottom: 1.25rem;
 }
 
-/* ── Column heading ─────────────────────────────────────── */
-.footer-heading {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 1.8px;
+.footer-badge-link {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.footer-badge-link:hover {
+  transform: scale(1.03);
+}
+
+.footer-brand-badge-img {
+  width: 155px;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.footer-col-heading {
+  color: var(--primary-sky-blue) !important;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 1.4rem;
   text-transform: uppercase;
-  color: #ffffff;
-  margin-bottom: 18px;
 }
 
-/* ── Link lists ─────────────────────────────────────────── */
-.footer-links {
+.footer-menu {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-.footer-links li {
-  margin-bottom: 11px;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: #8fa3b1;
-  line-height: 1.5;
-}
-
-.footer-links a {
-  color: #a8d8ef;
-  text-decoration: none;
-  transition: color 0.2s ease, padding-left 0.2s ease;
-}
-
-.footer-links a:hover {
-  color: #20a7db;
-  padding-left: 4px;
-}
-
-/* ── Contact list ───────────────────────────────────────── */
-.footer-contact li {
-  display: flex;
-  align-items: flex-start;
-  gap: 9px;
-  color: #8fa3b1;
-}
-
-.footer-contact__icon {
-  flex-shrink: 0;
+.footer-menu li {
+  margin-bottom: 0.85rem;
   font-size: 0.95rem;
+}
+
+.footer-menu a {
+  color: #c9d6de !important;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-block;
+  font-weight: 400;
+}
+
+.footer-menu a:hover {
+  color: var(--primary-sky-blue) !important;
+  transform: translateX(2px);
+}
+
+.contact-address {
+  color: #c9d6de;
   line-height: 1.5;
+  font-weight: 400;
 }
 
-/* ── Bottom bar ─────────────────────────────────────────── */
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 18px 0;
+.footer-divider-line {
+  height: 1px;
+  background-color: rgba(201, 214, 222, 0.15);
+  width: 100%;
 }
 
-.footer-copy {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: #55707f;
-  text-align: center;
-  margin: 0;
-  letter-spacing: 0.2px;
+.footer-copyright-text {
+  color: #8b99a4;
+  font-size: 0.9rem;
+  font-weight: 400;
 }
-
