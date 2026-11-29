@@ -58,11 +58,6 @@ const destinations = [
     id: "chitral",
     name: "Chitral",
     surcharge: 18000
-  },
-  {
-    id: "hunza",
-    name: "Hunza",
-    surcharge: 17000
   }
 ];
 
