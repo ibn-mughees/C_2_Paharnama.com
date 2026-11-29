@@ -1,0 +1,20 @@
+Created At: 2026-11-29T09:41:33+05:00
+Completed At: 2026-11-29T09:41:38+05:00
+Command exited with code 1.
+
+Command output:
+'""C:\Program' is not recognized as an internal or external command,
+operable program or batch file.
+Get-Item : Cannot find path 'C:\Users\Ali Traders\.gemini\antigr
+avity-cli\brain\330eee62-ca56-4731-bb57-20b146853487\scratch\dom
+.html' because it does not exist.
+At line:1 char:683
++ ... m.html""' ; Get-Item "C:\Users\Ali 
+Traders\.gemini\antigravity-cli\br ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\Ali Tr. 
+   ..cratch\dom.html:String) [Get-Item], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell 
+   .Commands.GetItemCommand
+ 
