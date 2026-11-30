@@ -1,0 +1,782 @@
+commit 9a60480575a139915875ff33182751afbcf35f67
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:11:54 2026 +0500
+
+    CHAT LOGS ASHKDJHASKJDHJK
+
+commit 029ff4cbd20a51c0fbec8895bb92a132d0e14bfd
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:07:29 2026 +0500
+
+    SPELLING MISTAKE
+
+commit 98c8ba01f534a3f6c18f293b853adc76d674c3fb
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:07:04 2026 +0500
+
+    IMAGES SLOP AHGFDBJKAHEYGFJKWQ
+
+commit 3180a59fd009843c353c118ba5d2490e5c1b036d
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:03:06 2026 +0500
+
+    Images Recovery mission
+
+commit a0a43cba85ba5c16c8137be612ff1c7c1b403164
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:00:38 2026 +0500
+
+    Wahab's Photos and logs
+
+commit 7e27f93f0e3812dae012297713c355c140e363cf
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:56:48 2026 +0500
+
+    Protoype photo  plus readme updates
+
+commit da489e78dad5f2af1293b0ac5fadea5576ed7fc5
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:37:33 2026 +0500
+
+    Readme and doc updates
+
+commit cc455538d13abadcbc213ab8f498fea06ebec567
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:21:23 2026 +0500
+
+    Update README.md
+
+commit 287c3da8c0d4f986b4b54a3eaca37738d4db947e
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 21:41:08 2026 +0500
+
+    Fixed zooming in issues
+    
+    Each page opened at a different zoom, hopefully fixed now
+
+commit 2514edd1109e3df9d267961e7c1b38064241ccaa
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 21:33:11 2026 +0500
+
+    Small Consistency changes regarding AI generated image content wooooooooooooooooooooooooooooooooooo
+
+commit ffcf7bd76a383ce3f0aa49d6b9742d963e850294
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 21:15:40 2026 +0500
+
+    Major Header revamp.
+    
+    Used a universal header for all pages to remove discrepancies
+
+commit a927be84173b0990f49e5cdd141834d18e2b5a1e
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 10:40:55 2026 +0500
+
+    rename
+
+commit db3d9cd6b31ea8c68d1d39cfb7265b4acf26d8d7
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 10:24:30 2026 +0500
+
+    Polishing changes, fixed directories, file naming issues and other problems
+
+commit 18d52861211807693a56c863ca03c1e0675d5919
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 10:10:34 2026 +0500
+
+    MORE OF WAHAB'S UPDATES AHHHHHHH
+
+commit 44d8bc1ea927ac93b460cd7b22ece6b30fd45add
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 10:05:08 2026 +0500
+
+    Adding Wahab's Pages manually as merging dletes them for some reason
+    
+    WHY???? I DONT KNOW
+
+commit 7e1e7f045329d69973459c0c4e1e32b9696e8b0f
+Merge: 2e1c613 7c09762
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 09:59:49 2026 +0500
+
+    Merge branch 'i263155' of https://github.com/ibn-mughees/C_2_Paharnama.com into i263155
+
+commit 7c0976232480cb4116b30f37fb7a6c7069dbd110
+Merge: 4ed9b94 a8ea070
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 09:59:17 2026 +0500
+
+    Merge pull request #28 from ibn-mughees/main
+    
+    Main merge
+
+commit 2e1c6138bb7ed8562100427069c1a6ac9f3a8a42
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 09:53:35 2026 +0500
+
+    changes to fix wahab's blunders
+
+commit 4ed9b94fb39a5ce747932b0b33fbcbfb49823d38
+Merge: e3baa20 860a467
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 09:25:24 2026 +0500
+
+    Merge pull request #27 from ibn-mughees/i263132
+    
+    I263132
+
+commit a8ea070e1da0b4f2001dd8e7a24df495a9a76167
+Merge: 49ecd49 860a467
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 09:13:05 2026 +0500
+
+    Merge pull request #24 from ibn-mughees/i263132
+    
+    Create index.html
+
+commit 860a4677f30e84f8d79b228e0c6f3fe8aa668f91
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 09:09:33 2026 +0500
+
+    Create index.html
+
+commit 49ecd49856d1001b505381a55e089e438aac0159
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 09:04:59 2026 +0500
+
+    Revert "Merge pull request #23 from ibn-mughees/i263132"
+    
+    This reverts commit f00f65fb34d524fbd294d077c0b0dc6371e03c55, reversing
+    changes made to 75d0d446aa6ea975008d2fe86edbc3196f405d81.
+
+commit f00f65fb34d524fbd294d077c0b0dc6371e03c55
+Merge: 75d0d44 789a52a
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 08:57:49 2026 +0500
+
+    Merge pull request #23 from ibn-mughees/i263132
+    
+    I263132
+
+commit 789a52a84ea82e99937d7f94508368b460e617be
+Merge: 26dabf6 1472078
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 23:09:03 2026 +0500
+
+    Merge branch 'i263132' of https://github.com/ibn-mughees/C_2_Paharnama.com into i263132
+
+commit 26dabf69b420aeeebe1ad5c7b3da0fa790f28a8f
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 23:08:43 2026 +0500
+
+    Revert "Delete README.md"
+    
+    This reverts commit ef3749a629745b8ba3cd025c5a5a7bae11ce5f5b.
+
+commit 1472078590b4bd5080b43574cade2157665daa57
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 10:02:12 2026 -0800
+
+    Create WhatsApp Image 2026-11-29 at 10.00.36 AM.jpeg
+
+commit 8cb9b34d0e8ce223d24bc1e7d0aaf1277b775a4c
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 09:45:56 2026 -0800
+
+    feedback photos and prototype photo pictures
+
+commit c64c7b1d050b48bb1facf2ef72c3329a13b8db50
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 09:34:36 2026 -0800
+
+    ai chat logs
+
+commit 75d0d446aa6ea975008d2fe86edbc3196f405d81
+Merge: eb7f19e 3cd8741
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 21:34:20 2026 +0500
+
+    Merge pull request #21 from ibn-mughees/i263127
+    
+    i263127 (Add Transportation, Booking and Tour Packages pages, logs and photos (Nabeeha))
+
+commit 3cd8741a44b71a63a5cf6bea4674cacd8f9f3bc1
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 21:22:33 2026 +0500
+
+    all transportation pages restored
+
+commit 95b02a59a9f277abf1e9d5f04b69cd8f878a01be
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 08:19:14 2026 -0800
+
+    final update
+
+commit 10b230ecbf690dfdce2c105131ebbeb56fa9319b
+Merge: 1e20aab eb7f19e
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 21:11:41 2026 +0500
+
+    Merge branch 'main' into i263127
+
+commit c4f3352dff0c93ab07dbd205137055e7baa8728d
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 08:11:00 2026 -0800
+
+    updated file
+
+commit 1e20aaba036765597da76ecbaa4551d8e74dfcf4
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 21:09:55 2026 +0500
+
+    Updated session conversation with antigravity
+
+commit 0a8649a2e1c70c3522c16df3cb45dde868cb7dec
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 21:06:45 2026 +0500
+
+    Pictures added along with text files of chat and conversations
+
+commit 9e245f556d2d3ff61e01e6b50f73f2d95eac2f11
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 07:56:44 2026 -0800
+
+    Delete Style.css.css
+
+commit 6c0bb86850a978c5d39b1a63db8a0a6eccf03442
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 07:34:23 2026 -0800
+
+    files update
+
+commit b60da4d47921912486fa04b8009d1d0fa100ab68
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 07:18:51 2026 -0800
+
+    Update style.css
+
+commit 9985a0c3ae570cc1308162792e979b2f613418ca
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 07:16:00 2026 -0800
+
+    ubdated files
+
+commit 49a46c9fdc326ae9d2f9ee049a21298a2153f737
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 07:12:47 2026 -0800
+
+    file update
+
+commit eb7f19e0ffbed2bb02851376ec3d2c682340bfb1
+Merge: 7427780 9308f5b
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 20:11:47 2026 +0500
+
+    Merge pull request #20 from ibn-mughees/i263119
+    
+    I263119
+
+commit 9308f5beada221af59b0ff017872a95430ca48e1
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sun Nov 29 16:41:57 2026 +0500
+
+    Add prototype and feedback photos
+
+commit 796e1f5b82361c5a8960b2c3e0528c5ef311fbe6
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sun Nov 29 16:14:36 2026 +0500
+
+    Add destination and card images
+
+commit 4c8b70618d616fdbcab82a08ea8059f22f5db26e
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sun Nov 29 16:01:05 2026 +0500
+
+    Replace destination vectors with real photography
+
+commit a13501d03b9263ffa31e642338f7512af10cca3d
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:55:37 2026 -0800
+
+    last update
+
+commit 36b848c781fe43d62169d2c07ff5f2583a54e616
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:50:46 2026 -0800
+
+    final updated files
+
+commit f83f14bc030514b197782f8dd66b08a5d4c0a268
+Merge: ff36665 1622f23
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:37:18 2026 -0800
+
+    Merge branch 'i263132' of https://github.com/ibn-mughees/C_2_Paharnama.com into i263132
+
+commit ff36665267951b4a258f53f5e601128b0e173e03
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:34:28 2026 -0800
+
+    updated
+
+commit c64f81705d8e158dae2b6190a3a95330f86a3027
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:21:56 2026 -0800
+
+    updated files
+
+commit 1622f239557ed8342dafc61915fb8390a06bfa2b
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:03:15 2026 -0800
+
+    Delete style.css
+
+commit 6026a35c82fe85884c8db7535f1a4b979c1bc394
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:03:00 2026 -0800
+
+    Delete script.js
+
+commit 18fe44686473b1e40cb2b9db50c9ba6e75ec1838
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:02:38 2026 -0800
+
+    Delete contact.html
+
+commit ef3749a629745b8ba3cd025c5a5a7bae11ce5f5b
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:02:19 2026 -0800
+
+    Delete README.md
+
+commit 680410612d6dc50be934ee9ab4b86f46a8ccf52e
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:01:44 2026 -0800
+
+    Delete PaharNama_Header.png
+
+commit 7606f95a689e94c62ebaf4c0ac2bc6b80f5ab255
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:01:27 2026 -0800
+
+    Delete PaharNama_Footer.png
+
+commit dfa90434e93346ad63bfb95bc7cabeb4c4fb74cd
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 02:01:07 2026 -0800
+
+    Delete High_contrast_logo.png
+
+commit 168969bdcb2743f07babb41f21d507aa2d76f939
+Merge: cedf2ec 60c1ead
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 01:50:34 2026 -0800
+
+    Merge branch 'i263132' of https://github.com/ibn-mughees/C_2_Paharnama.com into i263132
+
+commit cedf2ec4bafe04f97784314c6a7927c52bf8e717
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sun Nov 29 01:50:10 2026 -0800
+
+    updated files
+
+commit 74277804b205b0bcb5520ebb907d9d47291c006c
+Merge: 1f5e1f4 a5b3734
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 13:58:51 2026 +0500
+
+    Merge branch 'main' of https://github.com/ibn-mughees/C_2_Paharnama.com
+
+commit a5b3734a5b64eaab3a5677cd121c0b957584d6cb
+Merge: 669b89b e3baa20
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Sun Nov 29 13:58:14 2026 +0500
+
+    Merge pull request #17 from ibn-mughees/i263155
+    
+    I263155
+
+commit 669b89b8365f6297a6e4a06bbdbb474094fdfbe4
+Merge: c09ed71 303112a
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 13:53:41 2026 +0500
+
+    Merge pull request #19 from ibn-mughees/i263117
+    
+    I263117
+
+commit c09ed71a8eac07366f2c130c8922858d9cf972e7
+Merge: 6917a7f 4176949
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 13:52:57 2026 +0500
+
+    Merge pull request #18 from ibn-mughees/i263119
+    
+    Add Gilgit, Skardu, and Chitral i-263119
+
+commit 303112a2fea8add6711a957cec409596dc40a760
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Sun Nov 29 13:49:39 2026 +0500
+
+    Completely formed the payment page, along with vertical prototype implementation
+
+commit f043df9c3c57c850f5cb2dd5fb6a6523a6a9bac6
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 13:05:56 2026 +0500
+
+    changes to the feedback photos folder with sub folders removed
+
+commit 32ae97f2b9b265947273a87196b220f06c362684
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 13:01:35 2026 +0500
+
+    feedback pictures added for i263127 and i263155
+
+commit 23cbcdfa002f07650e74429ecb99b7c4fa6a36ad
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 12:08:38 2026 +0500
+
+    Added links, feature table and contribution to README
+
+commit b590fd306e4ea1d3b2470b20e2ac0c274590272b
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 10:50:16 2026 +0500
+
+    Added Antigravity Session Logs
+
+commit 4176949a8c3f7d5ec687f3066c4cc95308f4c532
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sun Nov 29 10:33:37 2026 +0500
+
+    Add Gilgit, Skardu, and Chitral destination pages
+
+commit b4ed897ee09dea38075890125b39a747a36aa3dd
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 09:54:31 2026 +0500
+
+    changes made to all three pages' headers
+
+commit 947e2ff7c7d679dff936c1c55c6caf24653e2e9f
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 09:47:45 2026 +0500
+
+    tourpackages page created along with images
+
+commit e3baa20d66559e9c2f9de557df8dd853c9c5adcc
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sun Nov 29 09:27:37 2026 +0500
+
+    Last page
+
+commit 3f5c91ef3a371197950a5c488e527042a8768012
+Merge: a4d5d74 1f5e1f4
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sun Nov 29 09:19:58 2026 +0500
+
+    Merge branch 'main' into i263127
+
+commit 60c1ead1f8942eb520efc6517bc546cea65ca1bf
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sat Nov 28 11:46:33 2026 -0800
+
+    Add files via upload
+
+commit c8279df26cdd9cb4d986bc05491b6b087bd75d0c
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sat Nov 28 01:59:11 2026 -0800
+
+    updated files
+
+commit 77fd550323e506d6e5ce14831cc3ab1c916c7be7
+Author: abdul210-abd <abd.sharpshooter39@gmail.com>
+Date:   Sat Nov 28 01:40:19 2026 -0800
+
+    Create location.html
+
+commit a4d5d74cba3cc0893393b51e77da161702ac8967
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sat Nov 28 13:08:44 2026 +0500
+
+    Changes made to locations and tour packages on the page
+
+commit 01199a097c6b08b72609b488573a2f9a8ef4cfb0
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sat Nov 28 13:05:57 2026 +0500
+
+    Booking page made
+
+commit d645a159e60dfe0060cc646079e56f936a9fc079
+Merge: 9e82527 37d0216
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Sat Nov 28 12:46:57 2026 +0500
+
+    Merge branch 'main' into i263127
+
+commit 1f5e1f435da0718257a772933e26844c62d9ee2f
+Merge: 37d0216 dc98ceb
+Author: i263119 <tj6122312@gmail.com>
+Date:   Sat Nov 28 12:45:54 2026 +0500
+
+    Merge pull request #14 from ibn-mughees/i263119
+    
+    I263119
+
+commit fe1969be4da13f891029fac40f78da9d02110e1c
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 12:37:45 2026 +0500
+
+    Revert "Merge pull request #12 from ibn-mughees/i263127"
+    
+    This reverts commit 41c4dbfb7295b25665935237b402ed951ece1dd4, reversing
+    changes made to f1d1c3ba59c3a53b5d9c85e5424216d32e4b199c.
+
+commit ba16e25c4ee90fa0f6e486cdcfa76f8188f9e7cc
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 12:37:40 2026 +0500
+
+    Revert "Merge pull request #13 from ibn-mughees/i263117"
+    
+    This reverts commit a9199e9673bf670b52efe4ffedface45fa370fb9, reversing
+    changes made to 41c4dbfb7295b25665935237b402ed951ece1dd4.
+
+commit a9199e9673bf670b52efe4ffedface45fa370fb9
+Merge: 41c4dbf f7dd583
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 12:19:37 2026 +0500
+
+    Merge pull request #13 from ibn-mughees/i263117
+    
+    I263117
+
+commit dc98cebc3fee679c565d7725aed219003da165d3
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sat Nov 28 12:18:38 2026 +0500
+
+    Add Gilgit, Skardu, and Chitral pages
+
+commit 41c4dbfb7295b25665935237b402ed951ece1dd4
+Merge: f1d1c3b 9e82527
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 12:18:33 2026 +0500
+
+    Merge pull request #12 from ibn-mughees/i263127
+    
+    I263127
+
+commit 6917a7f5a5a4b471825ce6b70bdee26c7c8ad9e3
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Sat Nov 28 11:31:39 2026 +0500
+
+    Day 2: Added session 2 AI log and page planning - 28 Nov
+
+commit f1d1c3ba59c3a53b5d9c85e5424216d32e4b199c
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 11:29:35 2026 +0500
+
+    maps.html pushed
+
+commit d2908b58156b2055b58d95aff1af223ce9a66a44
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 11:25:14 2026 +0500
+
+    pakistan map for map page
+
+commit 37d0216d94fd8354abc6f4de3536e9969edac52b
+Merge: 5056081 4ceacc5
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 11:01:02 2026 +0500
+
+    Merge pull request #11 from ibn-mughees/i263155
+    
+    Maps preview pictures
+
+commit 4ceacc5964582f43602d27caf3675dc77c59fa65
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 10:58:42 2026 +0500
+
+    Maps preview pictures
+
+commit f7dd583ad0e2b160f7fb895148aa7def8db8ea58
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Sat Nov 28 10:56:57 2026 +0500
+
+    Deployed HotAf page along with 8 hotels, pictures and hotel partnership programme options
+
+commit 505608124b01cd2fbc4377f66a1bfe426ee54008
+Merge: cb4b2f4 819f34d
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Sat Nov 28 00:05:56 2026 +0500
+
+    Merge pull request #10 from ibn-mughees/i263155
+    
+    I263155
+
+commit 819f34d3b215610b7cb575d5e38db8ea3ab26e8b
+Merge: a177b24 06fadfb
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 23:37:47 2026 +0500
+
+    Merge branch 'i263155' of https://github.com/ibn-mughees/C_2_Paharnama.com into i263155
+
+commit cb4b2f42f72fb985ed8d54b17b684e3c1c318509
+Merge: dae6128 f432929
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Fri Nov 27 23:31:11 2026 +0500
+
+    Merge pull request #9 from ibn-mughees/i263117
+    
+    I263117
+
+commit a177b241e2b87f5d9500c104e9c323572f689cfe
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 23:30:45 2026 +0500
+
+    shadow
+
+commit 06fadfbca27b8341228d2fc6b2a4cf3598712245
+Merge: 5cf8816 dae6128
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 23:28:22 2026 +0500
+
+    Merge pull request #8 from ibn-mughees/main
+    
+    pull
+
+commit f432929d245ad2bcd650b298abd019780944bcb8
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Fri Nov 27 23:26:10 2026 +0500
+
+    Implemented Travellers Gallery page with valley filters, modal lightbox, and localStorage
+
+commit 82dd435fdfad4f31ca5027471f639b9264cb6d18
+Author: Muhammad Talha Javed (i263119) <tj6122312@gmail.com>
+Date:   Fri Nov 27 23:23:39 2026 +0500
+
+    Initial setup and folder structure by i263119
+
+commit 5cf88168408036f97816c066a4662c88283eb9aa
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 22:47:22 2026 +0500
+
+    Home page files
+
+commit dae61281e5fdc7a3c23f4c05796ad400b766a8e6
+Merge: 42825f1 46542fe
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 22:33:05 2026 +0500
+
+    Merge pull request #7 from ibn-mughees/i263155
+    
+    I263155
+
+commit 46542fe5a154c86f6af79b97a026cc432098c227
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 22:32:24 2026 +0500
+
+    name
+
+commit 93340f6f310bd1482282437183e5199e31fa54f4
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 22:27:57 2026 +0500
+
+    +966 to +92
+
+commit 9ea68c3b842bf9106571e5358518eb44f681ca64
+Merge: cf84631 42825f1
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Fri Nov 27 21:38:43 2026 +0500
+
+    Merge pull request #6 from ibn-mughees/main
+    
+    added theme and kenny ackerman (for some reason)
+
+commit 42825f12e8a850e75ae493b76acfdccf9e8f5428
+Merge: 6f56c4c f8d7308
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 21:32:18 2026 +0500
+
+    Merge pull request #5 from ibn-mughees/i263155
+    
+    Theme and Kenny ackerman uploaded
+
+commit f8d73080119b8db61a3cf9e6a79c9d381b3d040c
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 21:31:32 2026 +0500
+
+    Theme and Kenny ackerman uploaded
+
+commit 9e825272427b2c3e9ec1070695c0c6d03c1d23aa
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Fri Nov 27 20:44:48 2026 +0500
+
+    transportation page updated with new images added in the page and a new drop down feature added
+
+commit 6f56c4c8a185c2422d39ababcfb11ca8884dbfee
+Merge: 229dd08 cf84631
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Fri Nov 27 20:06:07 2026 +0500
+
+    Merge pull request #4 from ibn-mughees/i263117
+    
+    Merge pull request #3 from ibn-mughees/main
+
+commit dc8abce81b865a62a7e680243af24f4aa632c599
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Fri Nov 27 20:05:59 2026 +0500
+
+    transportation page and additional header and footer images for reference
+
+commit cf846319ebc5d503cf71a9ecfaa31c646984a5be
+Merge: 60380dc 229dd08
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Fri Nov 27 20:00:27 2026 +0500
+
+    Merge pull request #3 from ibn-mughees/main
+    
+    added 2 new imgs
+
+commit 229dd084863692896d540d713fe49f980b107f30
+Merge: 60380dc fd8a3bb
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 19:45:10 2026 +0500
+
+    Merge pull request #2 from ibn-mughees/i263155
+    
+    I263155
+
+commit fd8a3bb318c3d8426316560fd40bc61561700fe6
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 19:44:00 2026 +0500
+
+    Header and footer SVGs (digital prototype)
+
+commit eb21ad03b2e047e5fbd785115a1f3ec03335247a
+Merge: 58ca568 60380dc
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 17:39:15 2026 +0500
+
+    Merge pull request #1 from ibn-mughees/main
+    
+    Initiating
+
+commit 60380dc151d20f9bd668ae3f3e68ca88e33889e6
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 17:35:26 2026 +0500
+
+    Main logo designs
+    
+    We'll use these universally across all web pages
+
+commit e06e684ebd32f80eaa3c692b579c59856fbf237b
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Fri Nov 27 11:59:51 2026 +0500
+
+    Creating folders
+    
+    Adding .gitkeep in each file temporarily, will be deleted later
+
+commit 58ca568f6b094189d730e4e04afe508906471cc5
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Thu Nov 26 19:33:34 2026 +0500
+
+    Initial commit
