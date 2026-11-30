@@ -1,0 +1,50 @@
+Created At: 2026-11-28T12:58:01+05:00
+Completed At: 2026-11-28T12:58:06+05:00
+Command exited with code 1.
+
+Command output:
+At line:4 char:20
++  = ([regex]::Match(, '(?s)<header.*?</header>')).Value;
++                    ~
+Missing ')' in method call.
+At line:4 char:48
++  = ([regex]::Match(, '(?s)<header.*?</header>')).Value;
++                                                ~
+Unexpected token ')' in expression or statement.
+At line:5 char:20
++  = ([regex]::Match(, '(?s)<header.*?</header>')).Value;
++                    ~
+Missing ')' in method call.
+At line:5 char:48
++  = ([regex]::Match(, '(?s)<header.*?</header>')).Value;
++                                                ~
+Unexpected token ')' in expression or statement.
+At line:6 char:20
++  = ([regex]::Match(, '(?s)<footer.*?</footer>')).Value;
++                    ~
+Missing ')' in method call.
+At line:6 char:48
++  = ([regex]::Match(, '(?s)<footer.*?</footer>')).Value;
++                                                ~
+Unexpected token ')' in expression or statement.
+At line:7 char:20
++  = ([regex]::Match(, '(?s)<footer.*?</footer>')).Value;
++                    ~
+Missing ')' in method call.
+At line:7 char:48
++  = ([regex]::Match(, '(?s)<footer.*?</footer>')).Value;
++                                                ~
+Unexpected token ')' in expression or statement.
+At line:8 char:166
++ ... on\.html\ aria-current=\page\, \ href=\transportation.html\') -eq ));
++                                                                      ~
+You must provide a value expression following the '-eq' operator.
+At line:11 char:9
++ if (-not ) { = Get-Item 'C:\Program Files (x86)\Microsoft\Edge\Applic ...
++         ~
+Missing expression after unary operator '-not'.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordExc 
+   eption
+    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
+ 

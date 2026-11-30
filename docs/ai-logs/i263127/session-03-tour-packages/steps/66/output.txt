@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+=== transportation.html ===
+
+                <li><a class="dropdown-item" 
+href="locations.html#gilgit">Gilgit</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#skardu">Skardu</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#chitral">Chitral</a></li>
+                <label for="destination-select" 
+class="form-label">Destination</label>
+                <select id="destination-select" 
+name="destination" class="form-select"><option value="">-- 
+Select a Destination --</option><option value="gilgit">Gilgit 
+(+PKR 15,000 surcharge)</option><option value="skardu">Skardu 
+(+PKR 20,000 surcharge)</option><option value="chitral">Chitral 
+(+PKR 18,000 surcharge)</option></select>
+              <li><a 
+href="locations.html#gilgit">Gilgit</a></li>
+              <li><a 
+href="locations.html#skardu">Skardu</a></li>
+              <li><a 
+href="locations.html#chitral">Chitral</a></li>
+JS_ERRORS=0
+=== booking.html ===
+                <li><a class="dropdown-item" 
+href="locations.html#gilgit">Gilgit</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#skardu">Skardu</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#chitral">Chitral</a></li>
+                <select id="destination" name="destination" 
+class="form-select"><option value="">Select 
+destination</option><option 
+value="Skardu">Skardu</option><option 
+value="Gilgit">Gilgit</option><option 
+value="Chitral">Chitral</option></select>
+              <li><a 
+href="locations.html#gilgit">Gilgit</a></li>
+              <li><a 
+href="locations.html#skardu">Skardu</a></li>
+              <li><a 
+href="locations.html#chitral">Chitral</a></li>
+JS_ERRORS=0
+=== tour-packages.html ===
+                <li><a class="dropdown-item" 
+href="locations.html#gilgit">Gilgit</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#skardu">Skardu</a></li>
+                <li><a class="dropdown-item" 
+href="locations.html#chitral">Chitral</a></li>
+              <li><a 
+href="locations.html#gilgit">Gilgit</a></li>
+              <li><a 
+href="locations.html#skardu">Skardu</a></li>
+              <li><a 
+href="locations.html#chitral">Chitral</a></li>
+JS_ERRORS=0
+=== HUNZA RE-SCAN ===
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\docs\ai-logs\26i-3117\session-01.md:39:- **`js/gallery.js`**: Modular Vanilla JS managing 8 curated Northern Pakistan entries (`Hunza`, `Skardu`, `Swat`, `Fairy Meadows`, `Gilgit`, `Chitral`), live pill counts, search & 4 sort modes (`Most Liked`, `Newest First`, `Oldest First`, `Random`), `localStorage` persistence for likes (`paharnama_gallery_likes`), user submissions (`paharnama_gallery_submissions`), and destination handoff (`paharnama_hotel_filter_region`).
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:16:  const VALLEYS = ['All', 'Hunza', 'Skardu', 'Swat', 'Fairy Meadows', 'Gilgit', 'Chitral'];
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:22:      valley: 'Hunza',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:29:        'We pulled over near Passu Glacier just before sunset as the granite spires turned molten gold above the turquoise Hunza River. Even in late October, the crisp Karakoram wind made hot apricot chai from a roadside stall taste unforgettable.'
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\gallery.js:34:      valley: 'Hunza',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\js\home.js:8:    trip: 'Hunza & Skardu',
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:6:  <meta name="description" content="PaharNama Travellers Gallery — Explore authentic photos and travel stories from Hunza, Skardu, Swat, Fairy Meadows, Gilgit, and Chitral.">
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:204:          <span id="story-modal-badge" class="location-badge">Hunza</span>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:259:              <option value="Hunza">Hunza</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:293:              <option value="../images/gallery_passu.png">Hunza — Passu Cones Golden Hour</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gallery.html:294:              <option value="../images/gallery_altit.png">Hunza — Altit Fort Apricot Blossoms</option>
+C:\Users\Ali Traders\Documents\software engineering\IICT\Project\C_2_Paharnama.com\pages\gilgit.html:102:            <p class="tab-lead">Gateway to Hunza, Naltar and Fairy Meadows.</p>
+
+
