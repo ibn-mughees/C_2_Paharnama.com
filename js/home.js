@@ -42,38 +42,6 @@ const REVIEWS = [
 const REVIEW_CYCLE_SECONDS = 64;
 
 /**
- * Sticky scroll-up header:
- * stays visible at top or when scrolling up; hides when scrolling down.
- */
-function initSmartStickyHeader() {
-  const header = document.getElementById('siteHeader');
-  if (!header) return;
-
-  let lastScrollY = window.scrollY;
-
-  window.addEventListener(
-    'scroll',
-    function () {
-      const currentY = window.scrollY;
-      const headerHeight = header.offsetHeight;
-      const mobileMenuOpen = Boolean(document.querySelector('#mainNavbar.show'));
-      const dropdownOpen = Boolean(header.querySelector('.dropdown-menu.show'));
-
-      if (currentY <= 10 || mobileMenuOpen || dropdownOpen) {
-        header.classList.remove('header-hidden');
-      } else if (currentY > lastScrollY && currentY > headerHeight) {
-        header.classList.add('header-hidden');
-      } else if (currentY < lastScrollY) {
-        header.classList.remove('header-hidden');
-      }
-
-      lastScrollY = currentY;
-    },
-    { passive: true }
-  );
-}
-
-/**
  * Build left-to-right review cards from REVIEWS array and wire pause toggle.
  */
 function initReviewsBar() {
@@ -122,6 +90,5 @@ function initReviewsBar() {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-  initSmartStickyHeader();
   initReviewsBar();
 });
