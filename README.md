@@ -57,7 +57,12 @@ Theme #24: Northern Pakistan tour company (Category: Travel & Hospitality)
 3. Price and cost of trip calculator with promocodes and discounts | Logic and Calculation | Payment and Transaction | Shahwaiz
 
 | [Feature] | [Category] | [Page] | Muhammad Talha Javed |
-| [Feature] | [Category] | [Page] | Abdul Wahab |
+
+feature 1 Team member cards rendered dynamically from a JavaScript array 	| Data & Display	| About Us
+  feature 2 Location cards generated from a JavaScript data list   	|  Data & Display     |	Locations
+ feature 3 Inquiry dropdown options generated from a JavaScript array   |	Data & Display |	Contact Us
+ feature 4  Animated stats counter (500+, 10k+, 15+) that counts up on scroll |	Interaction  |	About Us
+"View Details" modal that pops up over the location cards
 
 ## Contribution Table
 | Name | Roll No | Pages Built | Features Built |
@@ -67,7 +72,7 @@ Theme #24: Northern Pakistan tour company (Category: Travel & Hospitality)
 | Shahwaiz Khan | 26I-3117 | Traveller's Gallery, Payment and Transaction, Hotels and Affiliations | completely interactive payment page that allows a user to select their desired payment mthod, (Jazzcash, RAAST, Bank transfer. I designed, developed, and integrated three core pages for the Paharnama Northern Pakistan tourism web platform—Travellers Gallery (pages/gallery.html), Hotels & Affiliates (pages/hotaf.html), and Payment & E-Receipt Checkout (pages/pay.html)—using semantic HTML5, modular custom CSS3, and zero-dependency Vanilla JavaScript. Adherence to the project's visual identity (Montserrat typography and the Sky Blue, Evening Blue, Glacier White, Deep Blue, and Sunrise Orange color palette) was maintained alongside self-contained stylesheets and strict relative paths to prevent team merge conflicts. To deliver an end-to-end user journey across the site, I implemented client-side state persistence via localStorage (paharnama_hotel_filter_region, paharnama_checkout, paharnama_affiliates, and paharnama_receipts) that links gallery destination browsing directly into regional hotel filtering and a 5-state vertical checkout workflow supporting JazzCash/EasyPaisa, RAAST/Online Bank Transfer, Card payments, dynamic promo/tax calculations, and printable digital booking vouchers.|
 
 | Muhammad Talha Javed | [roll no] | Gilgit, Skardu, Chitral | [features] |
-| Abdul Wahab | [roll no] | Location, Contact Information, About | [features] |
+| Abdul Wahab | 26I-3132 | Location, Contact Information, About | About Us: team member cards generated from JS data (without image placeholders), animated stats counter that counts up on scroll using Intersection Observer, FAQ accordion section. Locations: location cards from JS data, "View Details" pop-up modal, filter logic to sort locations, "Save to Wishlist" functionality saved to localStorage. Contact Us: inquiry dropdown options from JS lists, contact form with 4 states and live validation (missing name, invalid email), draft auto-save to localStorage so data isn't lost on reload, message character limit counter, "Copy Email" button interaction. All pages: responsive CSS zigzag footer with cropped logo, hamburger menu, focus outlines, ARIA labels, and alt text. |
 
 ## AI Image Disclosure
 Some images on this website were generated using AI.
