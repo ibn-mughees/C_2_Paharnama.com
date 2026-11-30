@@ -56,7 +56,12 @@ Theme #24: Northern Pakistan tour company (Category: Travel & Hospitality)
 2. Interactive Image gallery with Like counts | Interaction | Traveller's Gallery | Shahwaiz
 3. Price and cost of trip calculator with promocodes and discounts | Logic and Calculation | Payment and Transaction | Shahwaiz
 
-| [Feature] | [Category] | [Page] | Muhammad Talha Javed |
+| Data & Display | Display of destination information and details | Gilgit, Skardu, Chitral | Talha |
+| Forms & Input | Trip cost calculator form with input validation | Gilgit, Skardu, Chitral | Talha |
+| State & Memory | Handling and updating user inputs in the trip cost calculator | Gilgit, Skardu, Chitral | Talha |
+| Interaction | Buttons that scroll users to specific sections of the page | Gilgit, Skardu, Chitral | Talha |
+| Logic & Calculation | Automatic calculation of trip cost based on user inputs | Gilgit, Skardu, Chitral | Talha |
+| Responsive & Accessible | Responsive layouts and accessible navigation | Gilgit, Skardu, Chitral | Talha |
 
 feature 1 Team member cards rendered dynamically from a JavaScript array 	| Data & Display	| About Us
   feature 2 Location cards generated from a JavaScript data list   	|  Data & Display     |	Locations
