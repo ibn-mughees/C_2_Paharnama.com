@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="../css/locations.css" />
+  <link rel="stylesheet" href="../css/header.css" />
   <style>
     .location-hero {
       background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/16/cf/24/caption.jpg?w=500&h=500&s=1');
@@ -20,51 +21,81 @@
 </head>
 
 <body data-location="skardu">
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
 
-  <!-- Sticky Header -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="../index.html" class="brand-link" aria-label="PaharNama Home">
-        <img src="../images/long_logo_SVG.svg" alt="PaharNama Logo" class="brand-logo" />
-      </a>
+  <!-- Sticky Scroll-Up Header (replicated from index.html) -->
+  <header id="siteHeader" class="site-header">
+    <nav class="navbar navbar-expand-xl site-navbar" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand me-3" href="../index.html">
+          <img src="../images/long_logo_SVG.svg" alt="PaharNama logo" class="site-logo">
+        </a>
 
-      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu"
-        aria-expanded="false" aria-controls="main-nav">
-        &#9776;
-      </button>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="../index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
-          <li><a href="tour-packages.html" class="nav-link">Tour Packages</a></li>
-          <li id="locations-dropdown" class="nav-dropdown">
-            <a href="#" id="locations-dropdown-toggle" class="nav-link active" aria-haspopup="true"
-              aria-expanded="false">
-              Locations
-              <svg class="dropdown-caret" viewBox="0 0 12 8" fill="none" aria-hidden="true">
-                <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round" />
-              </svg>
-            </a>
-            <ul class="dropdown-menu" aria-label="Destinations submenu">
-              <li><a href="gilgit.html" class="dropdown-link">Gilgit</a></li>
-              <li><a href="skardu.html" class="dropdown-link active">Skardu</a></li>
-              <li><a href="chitral.html" class="dropdown-link">Chitral</a></li>
-              <li><a href="maps.html" class="dropdown-link">Maps</a></li>
-            </ul>
-          </li>
-          <li><a href="transportation.html" class="nav-link">Transportation</a></li>
-          <li><a href="hotels.html" class="nav-link">Hotels</a></li>
-          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-          <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-        <a href="booking.html?destination=skardu" class="btn btn-sm header-cta">Book Now</a>
-      </nav>
-    </div>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tourpackage.html">Tour Packages</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle nav-locations-toggle active"
+                href="location.html"
+                id="locationsDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Locations
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="locationsDropdown">
+                <li><a class="dropdown-item" href="location.html">Locations Overview</a></li>
+                <li><a class="dropdown-item" href="gilgit.html">Gilgit</a></li>
+                <li><a class="dropdown-item active" aria-current="page" href="skardu.html">Skardu</a></li>
+                <li><a class="dropdown-item" href="chitral.html">Chitral</a></li>
+                <li><a class="dropdown-item" href="maps.html">Maps</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="transportation.html">Transportation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hotaf.html">Hotels</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="d-flex mt-2 mt-xl-0">
+            <a href="booking.html" class="btn-header-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main id="mainContent">
     <!-- Hero Banner -->
     <section class="location-hero" aria-labelledby="hero-title">
       <div class="hero-scrim" aria-hidden="true"></div>
@@ -373,6 +404,7 @@
     </div>
   </footer>
 
+  <script src="../js/header.js"></script>
   <script src="../js/locations.js"></script>
 </body>
 

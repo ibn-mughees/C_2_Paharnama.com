@@ -101,37 +101,6 @@ function createSvgElement(tag, attrs) {
 }
 
 /**
- * Sticky scroll-up header behavior matching index.html.
- */
-function initSmartStickyHeader() {
-  const header = document.getElementById('siteHeader');
-  if (!header) return;
-
-  let lastScrollY = window.scrollY;
-
-  window.addEventListener(
-    'scroll',
-    function () {
-      const currentY = window.scrollY;
-      const headerHeight = header.offsetHeight;
-      const mobileMenuOpen = Boolean(document.querySelector('#mainNavbar.show'));
-      const dropdownOpen = Boolean(header.querySelector('.dropdown-menu.show'));
-
-      if (currentY <= 10 || mobileMenuOpen || dropdownOpen) {
-        header.classList.remove('header-hidden');
-      } else if (currentY > lastScrollY && currentY > headerHeight) {
-        header.classList.add('header-hidden');
-      } else if (currentY < lastScrollY) {
-        header.classList.remove('header-hidden');
-      }
-
-      lastScrollY = currentY;
-    },
-    { passive: true }
-  );
-}
-
-/**
  * Render the 3 interactive routes onto #mapRoutesOverlay and wire hover + left-click selection.
  */
 function initInteractiveMap() {
@@ -366,6 +335,5 @@ function initInteractiveMap() {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-  initSmartStickyHeader();
   initInteractiveMap();
 });

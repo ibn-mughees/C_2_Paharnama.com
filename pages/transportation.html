@@ -16,26 +16,33 @@
 
   <!-- Custom CSS for the Transportation page -->
   <link rel="stylesheet" href="../css/transportation.css">
+  <link rel="stylesheet" href="../css/header.css">
 </head>
 <body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
 
-  <!-- Header Section: Site logo, navigation links, and Book Now button -->
-  <header class="site-header">
-    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+  <!-- Sticky Scroll-Up Header (replicated from index.html) -->
+  <header id="siteHeader" class="site-header">
+    <nav class="navbar navbar-expand-xl site-navbar" aria-label="Primary navigation">
       <div class="container">
-        <!-- Brand Logo linking back to the Home page -->
-        <a class="navbar-brand" href="../index.html">
-          <img src="../images/long_logo_SVG.svg" alt="PaharNama logo" class="header-logo">
+        <a class="navbar-brand me-3" href="../index.html">
+          <img src="../images/long_logo_SVG.svg" alt="PaharNama logo" class="site-logo">
         </a>
 
-        <!-- Mobile hamburger menu button powered by Bootstrap collapse -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation menu">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
           <span class="navbar-toggler-icon"></span>
         </button>
 
-        <!-- Collapsible navigation links -->
         <div class="collapse navbar-collapse" id="mainNavbar">
-          <ul class="navbar-nav mx-auto align-items-lg-center">
+          <ul class="navbar-nav mx-auto mb-2 mb-xl-0 align-items-xl-center gap-xl-1">
             <li class="nav-item">
               <a class="nav-link" href="../index.html">Home</a>
             </li>
@@ -43,24 +50,32 @@
               <a class="nav-link" href="about.html">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="tour-packages.html">Tour Packages</a>
+              <a class="nav-link" href="tourpackage.html">Tour Packages</a>
             </li>
             <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="locations.html" id="locationsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <a
+                class="nav-link dropdown-toggle nav-locations-toggle"
+                href="location.html"
+                id="locationsDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
                 Locations
               </a>
               <ul class="dropdown-menu" aria-labelledby="locationsDropdown">
-                <li><a class="dropdown-item" href="locations.html">All Locations</a></li>
-                <li><a class="dropdown-item" href="locations.html#gilgit">Gilgit</a></li>
-                <li><a class="dropdown-item" href="locations.html#skardu">Skardu</a></li>
-                <li><a class="dropdown-item" href="locations.html#chitral">Chitral</a></li>
+                <li><a class="dropdown-item" href="location.html">Locations Overview</a></li>
+                <li><a class="dropdown-item" href="gilgit.html">Gilgit</a></li>
+                <li><a class="dropdown-item" href="skardu.html">Skardu</a></li>
+                <li><a class="dropdown-item" href="chitral.html">Chitral</a></li>
+                <li><a class="dropdown-item" href="maps.html">Maps</a></li>
               </ul>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="transportation.html" aria-current="page">Transportation</a>
+              <a class="nav-link active" aria-current="page" href="transportation.html">Transportation</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="hotels.html">Hotels</a>
+              <a class="nav-link" href="hotaf.html">Hotels</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="gallery.html">Gallery</a>
@@ -70,9 +85,8 @@
             </li>
           </ul>
 
-          <!-- Primary call-to-action button in the header -->
-          <div class="header-action mt-3 mt-lg-0">
-            <a href="booking.html" class="btn btn-sunrise">Book Now</a>
+          <div class="d-flex mt-2 mt-xl-0">
+            <a href="booking.html" class="btn-header-book">Book Now</a>
           </div>
         </div>
       </div>
@@ -80,7 +94,7 @@
   </header>
 
   <!-- Main Content Area -->
-  <main>
+  <main id="mainContent">
 
     <!-- Hero Section: Main page heading and subtitle -->
     <section class="hero-section text-center">
@@ -242,6 +256,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 
   <!-- Custom JavaScript for Transportation page features -->
+  <script src="../js/header.js"></script>
   <script src="../js/transportation.js"></script>
 </body>
 </html>

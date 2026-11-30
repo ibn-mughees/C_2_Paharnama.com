@@ -46,77 +46,6 @@ select:focus-visible {
 }
 
 /* ==========================================================================
-   Header & Navigation Bar
-   ========================================================================== */
-
-/* Header container with clean white background and thin light bottom line */
-.site-header {
-  background-color: var(--card-white);
-  border-bottom: 1px solid var(--light-border);
-  padding: 0.6rem 0;
-}
-
-/* Header logo sizing */
-.header-logo {
-  height: 52px;
-  width: auto;
-}
-
-/* Standard navigation links */
-.site-header .nav-link {
-  color: var(--body-text);
-  font-weight: 500;
-  font-size: 0.98rem;
-  padding: 0.5rem 0.85rem;
-  margin: 0 0.15rem;
-  position: relative;
-  transition: color 0.2s ease;
-}
-
-/* Hover and focus states for navigation links */
-.site-header .nav-link:hover,
-.site-header .nav-link:focus {
-  color: var(--evening-blue);
-}
-
-/* Active page link: Sky Blue text with a Sky Blue underline */
-.site-header .nav-link.active {
-  color: var(--sky-blue);
-  font-weight: 600;
-}
-
-.site-header .nav-link.active::after {
-  content: "";
-  display: block;
-  width: 100%;
-  height: 3px;
-  background-color: var(--sky-blue);
-  border-radius: 2px;
-  margin-top: 4px;
-}
-
-/* Dropdown menu styling for Locations */
-.site-header .dropdown-menu {
-  border: 1px solid var(--light-border);
-  border-radius: 10px;
-  box-shadow: 0 8px 20px rgba(18, 24, 29, 0.08);
-  padding: 0.5rem;
-}
-
-.site-header .dropdown-item {
-  color: var(--body-text);
-  border-radius: 6px;
-  padding: 0.5rem 0.9rem;
-  font-weight: 500;
-}
-
-.site-header .dropdown-item:hover,
-.site-header .dropdown-item:focus {
-  background-color: var(--glacier-white);
-  color: var(--evening-blue);
-}
-
-/* ==========================================================================
    Buttons (Sunrise Orange & Selected State)
    ========================================================================== */
 
@@ -577,12 +506,6 @@ select:focus-visible {
 /* ==========================================================================
    Responsive Adjustments for Mobile Screens
    ========================================================================== */
-
-@media (max-width: 991.98px) {
-  .site-header .nav-link.active::after {
-    width: 120px;
-  }
-}
 
 @media (max-width: 575.98px) {
   .hero-section {
