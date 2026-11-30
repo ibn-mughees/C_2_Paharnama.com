@@ -1,3 +1,9 @@
+commit 53783d6e92deff31fb8d32c87d374b0d3045c883
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 23:28:16 2026 +0500
+
+    Update git-history.txt
+
 commit 8aae1b45978ab766a320c9a6ae2398018b6155cb
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 23:27:24 2026 +0500
@@ -10,17 +16,44 @@ Date:   Mon Nov 30 23:27:01 2026 +0500
 
     Update README.md
 
+commit 6788a14c4c765eb76fe94f2b67afe46d23f0195f
+Merge: a84f705 1f54d97
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 23:25:42 2026 +0500
+
+    Merge pull request #36 from ibn-mughees/i263155
+    
+    Git history and Report upload
+
 commit 1f54d978c425671301273c17bb648a8facc93d58
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 23:25:01 2026 +0500
 
     Git history and Report upload
 
+commit a84f7058a89cb0b22c4433fdc6bbc29c5dfec097
+Merge: 4d92479 9a60480
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 23:13:10 2026 +0500
+
+    Merge pull request #35 from ibn-mughees/i263155
+    
+    CHAT LOGS ASHKDJHASKJDHJK
+
 commit 9a60480575a139915875ff33182751afbcf35f67
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 23:11:54 2026 +0500
 
     CHAT LOGS ASHKDJHASKJDHJK
+
+commit 4d924795850c282b94501251cb829dd64a253899
+Merge: 8b36380 029ff4c
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 23:08:11 2026 +0500
+
+    Merge pull request #34 from ibn-mughees/i263155
+    
+    I263155
 
 commit 029ff4cbd20a51c0fbec8895bb92a132d0e14bfd
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
@@ -52,6 +85,15 @@ Date:   Mon Nov 30 22:56:48 2026 +0500
 
     Protoype photo  plus readme updates
 
+commit 8b36380d500f3e1db5db5046ab340519326788f2
+Merge: 864fc92 da489e7
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 22:38:23 2026 +0500
+
+    Merge pull request #33 from ibn-mughees/i263155
+    
+    I263155
+
 commit da489e78dad5f2af1293b0ac5fadea5576ed7fc5
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 22:37:33 2026 +0500
@@ -63,6 +105,48 @@ Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 22:21:23 2026 +0500
 
     Update README.md
+
+commit 864fc9244ee58dfba893236fc7b1952488897c00
+Merge: d7a64fd 64d0446
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:20:05 2026 +0500
+
+    Merge pull request #32 from ibn-mughees/i263127
+    
+    Pull request i263127 to Main
+
+commit 64d0446fc972dc7f7ad1d2c19fdd6479856c8511
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 22:09:29 2026 +0500
+
+    Readme updated
+
+commit 91282bc412e3e17c44b1926c30e48df03250c3a9
+Merge: f56527d d7a64fd
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:06:40 2026 +0500
+
+    Merge pull request #30 from ibn-mughees/main
+    
+    CHANHGES
+
+commit c8e852b007f64b472be1a01f6887aa9b48bce427
+Merge: 3cd8741 d7a64fd
+Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
+Date:   Mon Nov 30 22:06:24 2026 +0500
+
+    Merge pull request #31 from ibn-mughees/main
+    
+    Pull request to i263127(Nabeeha)
+
+commit d7a64fdd59d38aa31aa84055edc1ffbdbb941fb6
+Merge: a8ea070 287c3da
+Author: Nabeeha Ali Mahmud (i263127) <i263127@isb.nu.edu.pk>
+Date:   Mon Nov 30 21:43:55 2026 +0500
+
+    Merge pull request #29 from ibn-mughees/i263155
+    
+    I263155
 
 commit 287c3da8c0d4f986b4b54a3eaca37738d4db947e
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
@@ -77,6 +161,12 @@ Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
 Date:   Mon Nov 30 21:33:11 2026 +0500
 
     Small Consistency changes regarding AI generated image content wooooooooooooooooooooooooooooooooooo
+
+commit f56527d3dcbe872a563f4405afbff94ab045c1d5
+Author: i263117-design <i263117@isb.nu.edu.pk>
+Date:   Mon Nov 30 21:30:18 2026 +0500
+
+    added json files for logs
 
 commit ffcf7bd76a383ce3f0aa49d6b9742d963e850294
 Author: Taha Mughees 26I-3155 <tahamughees.7695@gmail.com>
