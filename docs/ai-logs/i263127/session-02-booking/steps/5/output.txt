@@ -1,0 +1,68 @@
+Created At: 2026-11-28T12:55:50+05:00
+Completed At: 2026-11-28T12:56:03+05:00
+Command exited with code 0.
+
+Command output:
+css
+docs
+images
+js
+pages
+index.html
+README.md
+css\.gitkeep.txt
+css\gallery.css
+css\home.css
+css\style.css
+css\transportation.css
+docs\ai-logs
+docs\design pages
+docs\feedback-photos
+docs\prototype-photos
+docs\ai-logs\26i-3117
+docs\ai-logs\i263117
+docs\ai-logs\i263119
+docs\ai-logs\i263127
+docs\ai-logs\i263132
+docs\ai-logs\i263155
+docs\ai-logs\26i-3117\session-01.md
+docs\ai-logs\i263117\.gitkeep.txt
+docs\ai-logs\i263119\.gitkeep.txt
+docs\ai-logs\i263127\.gitkeep.txt
+docs\ai-logs\i263132\.gitkeep.txt
+docs\ai-logs\i263155\.gitkeep.txt
+docs\design pages\PaharNama_FooterPNG.png
+docs\design pages\PaharNama_HeaderPNG.png
+docs\feedback-photos\.gitkeep.txt
+docs\prototype-photos\.gitkeep.txt
+images\.gitkeep.txt
+images\car1_transportation_Nabeeha.png
+images\car2_transportation_Nabeeha.jpg
+images\car3_transportation_Nabeeha.png
+images\chitral_maps_taha.jpg
+images\default_logo_SVG.svg
+images\fairymeadows_home_taha.jpg
+images\gallery_altit.png
+images\gallery_chitral.png
+images\gallery_deosai.png
+images\gallery_gilgit.png
+images\gallery_kachura.png
+images\gallery_mahodand.png
+images\gallery_nangaparbat.png
+images\gallery_passu.png
+images\gallery_swat.png
+images\giglit_maps_taha.jpg
+images\high_contrast_logo_SVG.svg
+images\Kenny.png
+images\long_logo_SVG.svg
+images\PaharNama_FooterSVG.svg
+images\PaharNama_HeaderSVG.svg
+images\skardu_maps_taha.jpg
+images\Theme.png
+js\.gitkeep.txt
+js\gallery.js
+js\home.js
+js\transportation.js
+pages\.gitkeep.txt
+pages\gallery.html
+pages\transportation.html

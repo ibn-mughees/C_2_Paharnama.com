@@ -1,0 +1,32 @@
+Created At: 2026-11-29T09:38:15+05:00
+Completed At: 2026-11-29T09:38:28+05:00
+Command exited with code 0.
+
+Command output:
+.gitkeep.txt
+birthday_tourpackages_nabeeha.png
+car1_transportation_Nabeeha.png
+car2_transportation_Nabeeha.jpg
+car3_transportation_Nabeeha.png
+chitral_maps_taha.jpg
+default_logo_SVG.svg
+fairymeadows_home_taha.jpg
+fieldtrip_tourpackages_nabeeha.png
+gallery_altit.png
+gallery_chitral.png
+gallery_deosai.png
+gallery_gilgit.png
+gallery_kachura.png
+gallery_mahodand.png
+gallery_nangaparbat.png
+gallery_passu.png
+gallery_swat.png
+giglit_maps_taha.jpg
+high_contrast_logo_SVG.svg
+Kenny.png
+long_logo_SVG.svg
+PaharNama_FooterSVG.svg
+PaharNama_HeaderSVG.svg
+skardu_maps_taha.jpg
+Theme.png
+wedding_tourpackages_nabeeha.png

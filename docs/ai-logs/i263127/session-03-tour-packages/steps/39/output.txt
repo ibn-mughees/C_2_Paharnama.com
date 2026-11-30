@@ -1,0 +1,89 @@
+Created At: 2026-11-29T09:41:42+05:00
+Completed At: 2026-11-29T09:41:49+05:00
+Command exited with code 0.
+
+Command output:
+
+        <div id="packages-cards-container" class="row g-4 
+align-items-start"><div class="col-12 col-md-4"><article 
+class="package-card" data-package-name="Field Trip"><img 
+src="../images/fieldtrip_tourpackages_nabeeha.png" 
+alt="Students on a school trip at a fort in northern Pakistan" 
+class="package-image"><button type="button" class="btn 
+btn-sunrise w-100 package-toggle-btn" data-bs-toggle="collapse" 
+data-bs-target="#package-dropdown-field-trip" 
+aria-expanded="false" 
+aria-controls="package-dropdown-field-trip"><span>Field 
+Trip</span><span class="package-arrow" 
+aria-hidden="true">â–¾</span></button><div 
+id="package-dropdown-field-trip" class="collapse mt-3" 
+data-bs-parent="#packages-cards-container"><div 
+class="package-details-box"><ul 
+class="package-details-list"><li 
+class="package-detail-item"><span 
+class="package-detail-label">Best for: </span>School/College 
+Trips</li><li class="package-detail-item"><span 
+class="package-detail-label">Price: </span>PKR 50,000 for 6 
+days</li><li class="package-detail-item"><span 
+class="package-detail-label">Areas: </span>Skardu, 
+Gilgit</li><li class="package-detail-item"><span 
+class="package-detail-label">Duration: </span>5 nights, 6 
+days</li></ul><button type="button" class="btn btn-sunrise 
+w-100 mt-3 package-select-btn" aria-pressed="false">Select this 
+Package</button></div></div></article></div><div class="col-12 
+col-md-4"><article class="package-card" 
+data-package-name="Wedding Packages"><img 
+src="../images/wedding_tourpackages_nabeeha.png" alt="Scenic 
+mountain valley decorated for a wedding tour in northern 
+Pakistan" class="package-image"><button type="button" 
+class="btn btn-sunrise w-100 package-toggle-btn" 
+data-bs-toggle="collapse" 
+data-bs-target="#package-dropdown-wedding-packages" 
+aria-expanded="false" 
+aria-controls="package-dropdown-wedding-packages"><span>Wedding 
+Packages</span><span class="package-arrow" 
+aria-hidden="true">â–¾</span></button><div 
+id="package-dropdown-wedding-packages" class="collapse mt-3" 
+data-bs-parent="#packages-cards-container"><div 
+class="package-details-box"><ul 
+class="package-details-list"><li 
+class="package-detail-item"><span 
+class="package-detail-label">Best for: </span>Newly 
+weds</li><li class="package-detail-item"><span 
+class="package-detail-label">Price: </span>PKR 17,000 for 3 
+days</li><li class="package-detail-item"><span 
+class="package-detail-label">Areas: </span>Chitral, 
+Skardu</li><li class="package-detail-item"><span 
+class="package-detail-label">Duration: </span>2 nights, 3 
+days</li></ul><button type="button" class="btn btn-sunrise 
+w-100 mt-3 package-select-btn" aria-pressed="false">Select this 
+Package</button></div></div></article></div><div class="col-12 
+col-md-4"><article class="package-card" 
+data-package-name="Birthday Packages"><img 
+src="../images/birthday_tourpackages_nabeeha.png" alt="Friends 
+and family celebrating a birthday outdoors in northern 
+Pakistan" class="package-image"><button type="button" 
+class="btn btn-sunrise w-100 package-toggle-btn" 
+data-bs-toggle="collapse" 
+data-bs-target="#package-dropdown-birthday-packages" 
+aria-expanded="false" aria-controls="package-dropdown-birthday-p
+ackages"><span>Birthday Packages</span><span 
+class="package-arrow" 
+aria-hidden="true">â–¾</span></button><div 
+id="package-dropdown-birthday-packages" class="collapse mt-3" 
+data-bs-parent="#packages-cards-container"><div 
+class="package-details-box"><ul 
+class="package-details-list"><li 
+class="package-detail-item"><span 
+class="package-detail-label">Best for: </span>Kids/All 
+ages</li><li class="package-detail-item"><span 
+class="package-detail-label">Price: </span>PKR 2,000 for 3 
+days</li><li class="package-detail-item"><span 
+class="package-detail-label">Areas: </span>Gilgit, 
+Chitral</li><li class="package-detail-item"><span 
+class="package-detail-label">Duration: </span>2 nights, 3 
+days</li></ul><button type="button" class="btn btn-sunrise 
+w-100 mt-3 package-select-btn" aria-pressed="false">Select this 
+Package</button></div></div></article></div></div>
+
+

@@ -1,0 +1,378 @@
+/* ==========================================================================
+   Shared Sticky Scroll-Up Header & Uniform Opening Scale
+   Used across index.html (root) and all webpages in pages/
+   ========================================================================== */
+
+/* Uniform root opening scale across all pages */
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  zoom: 1;
+}
+
+body {
+  font-size: 1rem;
+  zoom: 1;
+}
+
+/* Skip link for keyboard navigation */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 2000;
+  background-color: #12181d;
+  color: #f4f9fc;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Sticky header container with smooth push-out animation on scroll down */
+#siteHeader.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background-color: #ffffff;
+  border-bottom: 1px solid #d3e3ed;
+  box-shadow: none;
+  padding: 0;
+  font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  transition: transform 0.28s ease-in-out;
+  will-change: transform;
+}
+
+#siteHeader.site-header.header-hidden {
+  transform: translateY(-100%);
+}
+
+#siteHeader *,
+#siteHeader *::before,
+#siteHeader *::after {
+  box-sizing: border-box;
+}
+
+#siteHeader a:focus-visible,
+#siteHeader button:focus-visible {
+  outline: 3px solid #20a7db;
+  outline-offset: 2px;
+}
+
+/* Navbar layout (mirrors Bootstrap 5.3.3 .navbar-expand-xl + .site-navbar) */
+#siteHeader .site-navbar {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 88px;
+  padding: 0.5rem 0;
+  margin: 0;
+}
+
+#siteHeader .container {
+  display: flex;
+  flex-wrap: inherit;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-right: 0.75rem;
+  padding-left: 0.75rem;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  #siteHeader .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  #siteHeader .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  #siteHeader .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  #siteHeader .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  #siteHeader .container {
+    max-width: 1320px;
+  }
+}
+
+/* Brand logo */
+#siteHeader .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3125rem 0;
+  margin-right: 1rem;
+  font-size: 1.25rem;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+#siteHeader .site-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+/* Mobile toggler */
+#siteHeader .navbar-toggler {
+  padding: 0.25rem 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: rgba(33, 37, 41, 0.65);
+  background-color: transparent;
+  border: 1px solid rgba(33, 37, 41, 0.15);
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease-in-out;
+}
+
+#siteHeader .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.25rem rgba(32, 167, 219, 0.25);
+}
+
+#siteHeader .navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: middle;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+}
+
+/* Collapsible navigation container */
+#siteHeader .collapse:not(.show) {
+  display: none;
+}
+
+#siteHeader .collapse.show {
+  display: block;
+}
+
+#siteHeader .navbar-collapse {
+  flex-basis: 100%;
+  flex-grow: 1;
+  align-items: center;
+}
+
+#siteHeader .navbar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0 auto 0.5rem;
+  list-style: none;
+}
+
+#siteHeader .nav-item {
+  margin: 0;
+  padding: 0;
+}
+
+#siteHeader .nav-link {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: #35414a;
+  padding: 0.5rem 0.7rem;
+  margin: 0;
+  position: relative;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+  background: transparent;
+  border: 0;
+}
+
+#siteHeader .nav-link:hover,
+#siteHeader .nav-link:focus-visible {
+  color: #0b78a6;
+}
+
+#siteHeader .nav-link.active {
+  font-weight: 700;
+  color: #0b78a6;
+}
+
+#siteHeader .nav-link.nav-locations-toggle {
+  color: #0b78a6;
+}
+
+/* Dropdown menu */
+#siteHeader .dropdown {
+  position: relative;
+}
+
+#siteHeader .dropdown-toggle {
+  white-space: nowrap;
+}
+
+#siteHeader .dropdown-toggle::after {
+  display: inline-block;
+  margin-left: 0.255em;
+  vertical-align: 0.255em;
+  content: "";
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-bottom: 0;
+  border-left: 0.3em solid transparent;
+}
+
+#siteHeader .dropdown-menu {
+  position: static;
+  z-index: 1000;
+  display: none;
+  min-width: 10rem;
+  margin: 0.125rem 0 0;
+  padding: 0.4rem 0;
+  font-size: 1rem;
+  color: #212529;
+  text-align: left;
+  list-style: none;
+  background-color: #ffffff;
+  background-clip: padding-box;
+  border: 1px solid #d3e3ed;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(18, 24, 29, 0.1);
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+#siteHeader .dropdown-menu.show {
+  display: block;
+}
+
+#siteHeader .dropdown-item {
+  display: block;
+  width: 100%;
+  clear: both;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #35414a;
+  text-align: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0.45rem 1rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+#siteHeader .dropdown-item:hover,
+#siteHeader .dropdown-item:focus-visible {
+  background-color: #f4f9fc;
+  color: #0b78a6;
+}
+
+#siteHeader .dropdown-item.active,
+#siteHeader .dropdown-item:active {
+  color: #ffffff;
+  background-color: #0d6efd;
+}
+
+/* Header CTA container & Book Now button */
+#siteHeader .d-flex {
+  display: flex;
+  margin-top: 0.5rem;
+}
+
+#siteHeader .btn-header-book {
+  display: inline-block;
+  background-color: #e8833a;
+  color: #f4f9fc;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: 8px;
+  padding: 0.72rem 1.75rem;
+  border: none;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+#siteHeader .btn-header-book:hover,
+#siteHeader .btn-header-book:focus-visible {
+  background-color: #d4712a;
+  color: #f4f9fc;
+}
+
+/* Desktop breakpoint matching navbar-expand-xl (>= 1200px) */
+@media (min-width: 1200px) {
+  #siteHeader .site-navbar {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+  }
+
+  #siteHeader .navbar-toggler {
+    display: none;
+  }
+
+  #siteHeader .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+  }
+
+  #siteHeader .navbar-nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+    margin-bottom: 0;
+  }
+
+  #siteHeader .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+  }
+
+  #siteHeader .d-flex {
+    margin-top: 0;
+  }
+
+  #siteHeader .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0.7rem;
+    right: 0.7rem;
+    bottom: -1.15rem;
+    height: 3px;
+    background-color: #20a7db;
+    border: none;
+    margin: 0;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #siteHeader.site-header {
+    transition: none;
+  }
+}

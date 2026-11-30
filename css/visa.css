@@ -1,0 +1,259 @@
+/* ==============================
+   VISA GUIDE HERO SLOGAN
+   ============================== */
+.visa-hero {
+  background: linear-gradient(135deg, var(--color-evening-blue) 0%, var(--color-sky-blue) 100%);
+  color: var(--color-glacier-white);
+  padding: 2.75rem 0 2.5rem;
+}
+
+.visa-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-footer-top);
+}
+
+.visa-slogan {
+  color: var(--color-glacier-white);
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-weight: 800;
+}
+
+.visa-subtitle {
+  color: var(--color-glacier-white);
+  max-width: 720px;
+  font-size: 1rem;
+  opacity: 0.95;
+}
+
+/* ==============================
+   VISA CHECK CARD
+   ============================== */
+.visa-check-section {
+  background-color: var(--color-glacier-white);
+  padding: 2rem 0 1.25rem;
+}
+
+.visa-card,
+.visa-guide-card,
+.invitation-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-header-border);
+  border-radius: 14px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 6px 20px rgba(18, 24, 29, 0.05);
+}
+
+.visa-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--color-heading);
+  margin-bottom: 0.35rem;
+}
+
+.visa-input {
+  border-color: var(--color-header-border);
+  color: var(--color-deep-blue);
+  font-size: 0.9375rem;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+}
+
+.visa-input:focus {
+  border-color: var(--color-sky-blue);
+  box-shadow: 0 0 0 0.2rem rgba(32, 167, 219, 0.2);
+}
+
+.visa-check-btn {
+  padding-top: 0.62rem;
+  padding-bottom: 0.62rem;
+  font-size: 0.95rem;
+}
+
+.visa-result-box {
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  border-left: 5px solid var(--color-sky-blue);
+  background-color: var(--color-glacier-white);
+}
+
+.visa-result-box.is-error {
+  border-left-color: var(--color-sunrise-orange);
+  background-color: #fff6f0;
+}
+
+.visa-result-box.is-warning {
+  border-left-color: var(--color-sunrise-orange);
+  background-color: #fff9f3;
+}
+
+.visa-result-title {
+  color: var(--color-h1);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.visa-result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-evening-blue);
+  margin-bottom: 0.6rem;
+}
+
+/* ==============================
+   5-STEP TIMELINE
+   ============================== */
+.visa-timeline-section {
+  background-color: var(--color-glacier-white);
+  padding: 1.25rem 0 1.75rem;
+}
+
+.visa-timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (max-width: 991.98px) {
+  .visa-timeline-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .visa-timeline-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.timeline-step-btn {
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-header-border);
+  border-radius: 12px;
+  padding: 0.95rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  position: relative;
+  transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.timeline-step-btn:hover,
+.timeline-step-btn:focus-visible,
+.timeline-step-btn.is-active {
+  border-color: var(--color-sky-blue);
+  box-shadow: 0 6px 16px rgba(32, 167, 219, 0.14);
+  transform: translateY(-2px);
+}
+
+.timeline-step-btn.is-active {
+  background-color: #eef8fc;
+}
+
+.timeline-step-number {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--color-evening-blue);
+  color: var(--color-glacier-white);
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline-step-btn.is-active .timeline-step-number {
+  background-color: var(--color-sky-blue);
+}
+
+.timeline-step-title {
+  display: block;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-h1);
+  line-height: 1.25;
+}
+
+.timeline-step-caption {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-caption);
+  margin-top: 0.2rem;
+}
+
+/* ==============================
+   GUIDE TEXT WALL & INVITATION FORM
+   ============================== */
+.visa-details-section {
+  background-color: var(--color-footer-top);
+  padding: 2rem 0 2.75rem;
+}
+
+.visa-guide-step + .visa-guide-step {
+  margin-top: 1.6rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-header-border);
+}
+
+.visa-guide-step-title {
+  color: var(--color-evening-blue);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.visa-guide-step p {
+  color: var(--color-body);
+  font-size: 0.94rem;
+  margin-bottom: 0.65rem;
+}
+
+.visa-guide-bullets {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--color-body);
+  font-size: 0.9rem;
+}
+
+.visa-guide-bullets li + li {
+  margin-top: 0.25rem;
+}
+
+.invitation-card {
+  position: sticky;
+  top: 104px;
+}
+
+@media (max-width: 991.98px) {
+  .invitation-card {
+    position: static;
+  }
+}
+
+.visa-check-label {
+  font-size: 0.85rem;
+  color: var(--color-body);
+}
+
+.invitation-feedback {
+  border-radius: 10px;
+  padding: 0.95rem 1.1rem;
+  background-color: #eef8fc;
+  border: 1px solid var(--color-sky-blue);
+  color: var(--color-deep-blue);
+  font-size: 0.9rem;
+}
