@@ -1,349 +1,157 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+/* Import Google Font: Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+/* =========================================================
+   PaharNama — Shared Theme Variables & Base Styles
+   This file contains ONLY global/shared styles used across
+   all pages. Page-specific styles live in their own files:
+     - about.css   → About page
+     - contact.css → Contact page
+     - location.css → Location page
+     - home.css    → Home page
+     - gallery.css → Gallery page
+   ========================================================= */
 
 :root {
-  /* Brand palette (Theme.png) */
-  --color-sky-blue: #20a7db;
-  --color-evening-blue: #0b78a6;
-  --color-glacier-white: #f4f9fc;
-  --color-deep-blue: #12181d;
-  --color-sunrise-orange: #e8833a;
-  --color-sunrise-orange-hover: #d4712a;
+    --primary-color: #20a7db;         /* Sky Blue */
+    --primary-undertone: #0b78a6;     /* Evening Blue */
+    --secondary-color: #f4f9fc;       /* Glacier White */
+    --tertiary-color: #12181d;        /* Deep Blue */
+    --btn-orange: #e8833a;            /* Sunrise Orange */
+    --btn-orange-hover: #d2722c;
+    --h2-h3-color: #35414a;           /* H2/H3 Heading color */
+    --body-text: #4a5560;             /* Main Body text */
+    --caption-color: #6b7882;         /* Captions */
 
-  /* Typography & surface colours */
-  --color-h1: #12181d;
-  --color-heading: #35414a;
-  --color-body: #4a5560;
-  --color-caption: #6b7882;
-  --color-white: #ffffff;
-  --color-header-border: #d3e3ed;
-
-  /* Footer colours (PaharNama_FooterSVG.svg) */
-  --color-footer-top: #e4f0f7;
-  --color-footer-bg: #19121d;
-  --color-footer-text: #c9d6de;
-  --color-footer-muted: #9fb0bb;
-  --color-footer-divider: #2a343c;
-
-  /* Font stack */
-  --font-primary: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+    /* Legacy / compatibility aliases */
+    --bg-color: var(--secondary-color);
+    --text-color: var(--body-text);
+    --dark-blue: var(--tertiary-color);
+    --sky-blue: var(--primary-color);
+    --orange: var(--btn-orange);
+    --orange-hover: var(--btn-orange-hover);
+    --sky-blue-hover: var(--primary-undertone);
 }
 
 body {
-  font-family: var(--font-primary);
-  color: var(--color-body);
-  background-color: var(--color-glacier-white);
-  line-height: 1.6;
-  margin: 0;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--secondary-color);
+    color: var(--body-text);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
 }
 
-main {
-  flex: 1 0 auto;
+/* Headings according to theme spec */
+h1, .brand-heading-1 {
+    color: var(--tertiary-color); /* #12181d */
+    font-weight: 800;
+    font-size: clamp(2.2rem, 5vw, 4.5rem);
+    line-height: 1.2;
 }
 
-/* Typography hierarchy scaled from Theme.png */
-h1,
-.h1 {
-  color: var(--color-h1);
-  font-weight: 800;
-  font-size: clamp(2.1rem, 4.5vw, 3.6rem);
-  line-height: 1.15;
+h2, .brand-heading-2 {
+    color: var(--h2-h3-color); /* #35414a */
+    font-weight: 700;
+    font-size: clamp(1.8rem, 3.8vw, 3.375rem);
+    line-height: 1.25;
 }
 
-h2,
-.h2 {
-  color: var(--color-heading);
-  font-weight: 700;
-  font-size: clamp(1.65rem, 3vw, 2.5rem);
-  line-height: 1.2;
+h3, .brand-heading-3 {
+    color: var(--h2-h3-color); /* #35414a */
+    font-weight: 700;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    line-height: 1.3;
 }
 
-h3,
-.h3 {
-  color: var(--color-heading);
-  font-weight: 700;
-  font-size: clamp(1.25rem, 2.2vw, 1.85rem);
-  line-height: 1.25;
+h4, h5, h6 {
+    color: var(--h2-h3-color);
+    font-weight: 600;
 }
 
-.text-caption {
-  color: var(--color-caption);
-  font-size: 0.875rem;
+/* Captions and subtext */
+caption, .caption-text, .text-caption, small, .small-caption {
+    color: var(--caption-color); /* #6b7882 */
+    font-size: 0.95rem;
 }
 
-/* Visible keyboard focus states across all interactive elements */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-[tabindex]:focus-visible {
-  outline: 3px solid var(--color-sky-blue);
-  outline-offset: 2px;
-}
-
-/* Skip link for keyboard navigation */
-.skip-link {
-  position: absolute;
-  top: -100px;
-  left: 1rem;
-  z-index: 2000;
-  background-color: var(--color-deep-blue);
-  color: var(--color-glacier-white);
-  padding: 0.5rem 1rem;
-  border-radius: 6px;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.skip-link:focus {
-  top: 0.75rem;
-}
-
-/* Sunrise Orange CTA button */
-.btn-sunrise {
-  background-color: var(--color-sunrise-orange);
-  color: var(--color-glacier-white);
-  font-weight: 700;
-  font-size: 1.05rem;
-  border: none;
-  border-radius: 8px;
-  padding: 0.75rem 1.75rem;
-  text-decoration: none;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.2s ease, transform 0.15s ease;
-}
-
-.btn-sunrise:hover,
-.btn-sunrise:focus-visible {
-  background-color: var(--color-sunrise-orange-hover);
-  color: var(--color-glacier-white);
-  transform: translateY(-1px);
-}
-
-/* ==============================
-   STICKY HEADER (scroll-up reveal)
-   ============================== */
+/* =========================================================
+   Shared Header & Navbar (used by about.html)
+   ========================================================= */
 .site-header {
-  position: sticky;
-  top: 0;
-  z-index: 1030;
-  background-color: var(--color-white);
-  border-bottom: 1px solid var(--color-header-border);
-  transition: transform 0.28s ease-in-out;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
 
-.site-header.header-hidden {
-  transform: translateY(-100%);
+.main-navbar {
+    padding: 0.75rem 0;
 }
 
-.site-navbar {
-  min-height: 88px;
-  padding-top: 0.5rem;
-  padding-bottom: 0.5rem;
+.main-navbar .navbar-brand img {
+    height: 52px;
+    width: auto;
+    object-fit: contain;
 }
 
-.site-logo {
-  height: 44px;
-  width: auto;
-  display: block;
+.main-navbar .navbar-nav .nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--body-text);
+    padding: 0.5rem 0.85rem;
+    position: relative;
+    transition: color 0.2s ease;
 }
 
-.site-navbar .nav-link {
-  font-weight: 600;
-  font-size: 0.9375rem;
-  color: var(--color-heading);
-  padding: 0.5rem 0.7rem;
-  position: relative;
-  transition: color 0.2s ease;
-  white-space: nowrap;
+.main-navbar .navbar-nav .nav-link:hover {
+    color: var(--primary-color);
 }
 
-.site-navbar .nav-link:hover,
-.site-navbar .nav-link:focus-visible {
-  color: var(--color-evening-blue);
+/* Active link: sky blue with bottom indicator */
+.main-navbar .navbar-nav .nav-link.active-sky-blue {
+    color: var(--primary-color) !important;
+    font-weight: 600;
 }
 
-.site-navbar .nav-link.active {
-  font-weight: 700;
-  color: var(--color-evening-blue);
-}
-
-@media (min-width: 1200px) {
-  .site-navbar .nav-link.active::after {
-    content: "";
+.main-navbar .navbar-nav .nav-link.active-sky-blue::after {
+    content: '';
     position: absolute;
-    left: 0.7rem;
-    right: 0.7rem;
-    bottom: -1.15rem;
+    bottom: -2px;
+    left: 0.85rem;
+    right: 0.85rem;
     height: 3px;
-    background-color: var(--color-sky-blue);
-  }
+    background-color: var(--primary-color);
+    border-radius: 2px;
 }
 
-.site-navbar .nav-locations-toggle {
-  color: var(--color-evening-blue);
+/* Dropdown styling */
+.dropdown-toggle::after {
+    vertical-align: 0.15em;
+    margin-left: 0.35em;
+    color: var(--primary-color);
 }
 
-.site-navbar .dropdown-menu {
-  border: 1px solid var(--color-header-border);
-  border-radius: 8px;
-  box-shadow: 0 8px 24px rgba(18, 24, 29, 0.1);
-  padding: 0.4rem 0;
+/* =========================================================
+   Shared Book Now Button
+   ========================================================= */
+.btn-book-now {
+    background-color: var(--btn-orange);
+    color: var(--secondary-color) !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    padding: 0.6rem 1.6rem;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    display: inline-block;
+    white-space: nowrap;
 }
 
-.site-navbar .dropdown-item {
-  font-weight: 500;
-  font-size: 0.9rem;
-  color: var(--color-heading);
-  padding: 0.45rem 1rem;
-}
-
-.site-navbar .dropdown-item:hover,
-.site-navbar .dropdown-item:focus-visible {
-  background-color: var(--color-glacier-white);
-  color: var(--color-evening-blue);
-}
-
-.btn-header-book {
-  background-color: var(--color-sunrise-orange);
-  color: var(--color-glacier-white);
-  font-weight: 600;
-  font-size: 0.9375rem;
-  border-radius: 8px;
-  padding: 0.72rem 1.75rem;
-  border: none;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: background-color 0.2s ease;
-}
-
-.btn-header-book:hover,
-.btn-header-book:focus-visible {
-  background-color: var(--color-sunrise-orange-hover);
-  color: var(--color-glacier-white);
-}
-
-/* ==============================
-   STATIC FOOTER (PaharNama_FooterSVG.svg)
-   ============================== */
-.site-footer {
-  position: static;
-  margin-top: auto;
-}
-
-/* Mountain-peak transition edge recreated in pure CSS */
-.footer-mountain-edge {
-  background-color: var(--color-footer-top);
-  height: 76px;
-  position: relative;
-  overflow: hidden;
-}
-
-.footer-mountain-edge::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: var(--color-footer-bg);
-  clip-path: polygon(
-    0% 100%,
-    0% 67.86%,
-    8.33% 35.71%,
-    13.89% 60.71%,
-    22.92% 10.71%,
-    29.86% 53.57%,
-    38.89% 25%,
-    48.61% 64.29%,
-    56.94% 17.86%,
-    65.28% 57.14%,
-    75% 28.57%,
-    83.33% 60.71%,
-    91.67% 21.43%,
-    100% 53.57%,
-    100% 100%
-  );
-}
-
-.footer-body {
-  background-color: var(--color-footer-bg);
-  color: var(--color-footer-text);
-  padding: 2.25rem 0 2rem;
-}
-
-.footer-tagline {
-  color: var(--color-footer-text);
-  font-size: 0.95rem;
-  line-height: 1.5;
-  max-width: 240px;
-  margin-bottom: 1.25rem;
-}
-
-.footer-logo {
-  width: 112px;
-  height: 112px;
-  object-fit: contain;
-  display: block;
-}
-
-.footer-heading {
-  color: var(--color-sky-blue);
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  margin-bottom: 1rem;
-}
-
-.footer-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.footer-list li + li {
-  margin-top: 0.55rem;
-}
-
-.footer-link {
-  color: var(--color-footer-text);
-  font-size: 0.9375rem;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.footer-link:hover,
-.footer-link:focus-visible {
-  color: var(--color-sky-blue);
-  text-decoration: underline;
-}
-
-.footer-contact-text {
-  color: var(--color-footer-text);
-  font-size: 0.9375rem;
-  margin: 0;
-}
-
-.footer-divider {
-  border-top: 1px solid var(--color-footer-divider);
-  margin: 2.25rem 0 1.25rem;
-}
-
-.footer-copyright {
-  color: var(--color-footer-muted);
-  font-size: 0.85rem;
-  margin: 0;
+.btn-book-now:hover,
+.btn-book-now:focus {
+    background-color: var(--btn-orange-hover);
+    color: #ffffff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(232, 131, 58, 0.35);
 }
