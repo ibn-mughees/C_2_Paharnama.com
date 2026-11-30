@@ -1,0 +1,17 @@
+Created At: 2026-11-29T09:41:24+05:00
+Completed At: 2026-11-29T09:41:29+05:00
+Command exited with code 1.
+
+Command output:
+At line:1 char:681
++ ... 
+n\330eee62-ca56-4731-bb57-20b146853487\scratch\dom.html""' && 
+Get-Ite ...
++                                                               
+ ~~
+The token '&&' is not a valid statement separator in this 
+version.
+    + CategoryInfo          : ParserError: (:) [], ParentContai 
+   nsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 

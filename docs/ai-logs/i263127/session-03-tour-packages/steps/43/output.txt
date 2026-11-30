@@ -1,0 +1,16 @@
+Created At: 2026-11-29T09:42:06+05:00
+Completed At: 2026-11-29T09:42:13+05:00
+Command exited with code 1.
+
+Command output:
+New-Object : Exception calling ".ctor" with "0" argument(s): 
+"Operation is not supported on this platform."
+At C:\Users\Ali Traders\.gemini\antigravity-cli\brain\330eee62-c
+a56-4731-bb57-20b146853487\scratch\verify_e2e.ps1:11 char:13
++ $listener = New-Object System.Net.HttpListener
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object 
+   ], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException, 
+   Microsoft.PowerShell.Commands.NewObjectCommand
+ 

@@ -1,0 +1,18 @@
+Created At: 2026-11-29T09:42:25+05:00
+Completed At: 2026-11-29T09:42:35+05:00
+Command exited with code 1.
+
+Command output:
+Invoke-RestMethod : Unable to connect to the remote server
+At C:\Users\Ali Traders\.gemini\antigravity-cli\brain\330eee62-c
+a56-4731-bb57-20b146853487\scratch\verify_e2e.ps1:50 char:14
++   $targets = Invoke-RestMethod 
+"http://127.0.0.1:$cdpPort/json"
++              
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.Htt 
+   pWebRequest:HttpWebRequest) [Invoke-RestMethod], WebExcepti  
+  on
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mic 
+   rosoft.PowerShell.Commands.InvokeRestMethodCommand
+ 

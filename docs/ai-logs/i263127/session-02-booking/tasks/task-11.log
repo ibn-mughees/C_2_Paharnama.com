@@ -1,0 +1,24 @@
+?? css/booking.css
+?? js/booking.js
+?? pages/booking.html
+node : The term 'node' is not recognized as the name of a cmdlet, function, 
+script file, or operable program. Check the spelling of the name, or if a path 
+was included, verify that the path is correct and try again.
+At line:1 char:228
++ ... coding = $OutputEncoding } catch {}; git status --short; node --versi ...
++                                                              ~~~~
+    + CategoryInfo          : ObjectNotFound: (node:String) [], CommandNotFound 
+   Exception
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+Program 'python.exe' failed to run: The file cannot be accessed by the systemAt 
+line:1 char:252
++ ... tus --short; node --version 2>$null; python --version 2>$null; Get-Co ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~.
+At line:1 char:252
++ ... tus --short; node --version 2>$null; python --version 2>$null; Get-Co ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedExc 
+   eption
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
