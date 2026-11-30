@@ -1,7 +1,20 @@
 /* ==========================================================================
-   Shared Sticky Scroll-Up Header (replicated from index.html & stylev2.css)
+   Shared Sticky Scroll-Up Header & Uniform Opening Scale
    Used across index.html (root) and all webpages in pages/
    ========================================================================== */
+
+/* Uniform root opening scale across all pages */
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  zoom: 1;
+}
+
+body {
+  font-size: 1rem;
+  zoom: 1;
+}
 
 /* Skip link for keyboard navigation */
 .skip-link {

@@ -71,8 +71,30 @@ select {
 }
 
 .container {
-  width: min(1200px, 92%);
+  width: 100%;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
   margin: 0 auto;
+}
+
+@media (min-width: 576px) {
+  .container { max-width: 540px; }
+}
+
+@media (min-width: 768px) {
+  .container { max-width: 720px; }
+}
+
+@media (min-width: 992px) {
+  .container { max-width: 960px; }
+}
+
+@media (min-width: 1200px) {
+  .container { max-width: 1140px; }
+}
+
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
 }
 
 /* Buttons */
