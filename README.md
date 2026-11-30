@@ -53,4 +53,4 @@ Theme #24: Northern Pakistan tour company (Category: Travel & Hospitality)
 | Abdul Wahab | [roll no] | Location, Contact Information, About | [features] |
 
 ## AI Image Disclosure
-Some images on this website were generated using ChatGpt Open AI.
+Some images on this website were generated using AI.
