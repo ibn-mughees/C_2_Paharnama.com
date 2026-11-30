@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - PaharNama</title>
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Shared Theme CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- Contact Page CSS -->
+  <link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header-section bg-white sticky-top shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light py-3">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center p-0" href="../index.html" aria-label="PaharNama Home">
+          <svg class="brand-logo" viewBox="0 0 210 56" width="165" height="44" role="img" aria-label="PaharNama logo" xmlns="http://www.w3.org/2000/svg">
+            <!-- Outer frame following mountain slope -->
+            <path d="M4 50 L4 18 Q4 4 18 8 C36 13 52 24 72 24 L204 24 L204 50 Z" fill="#0b78a6" stroke="#12181d" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- Sky Blue mountain peak section on left -->
+            <path d="M5.5 48.5 L5.5 18.5 Q5.5 6.5 18 10 C35 15 50 24.5 69 25 L54 48.5 Z" fill="#20a7db"/>
+            <!-- Cable line & gondola car -->
+            <path d="M6 16 Q26 11 45 20" fill="none" stroke="#12181d" stroke-width="1.2"/>
+            <line x1="20" y1="14" x2="20" y2="21" stroke="#12181d" stroke-width="1.3"/>
+            <rect x="13.5" y="21" width="13" height="11" rx="2.5" fill="#4a5560" stroke="#12181d" stroke-width="1.5"/>
+            <rect x="16" y="23.5" width="8" height="4.5" rx="1" fill="#f4f9fc"/>
+            <circle cx="17" cy="30" r="1" fill="#e8833a"/>
+            <circle cx="23" cy="30" r="1" fill="#20a7db"/>
+            <!-- Brand Wordmark -->
+            <text x="122" y="43" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="21" letter-spacing="0.5" fill="#12181d">PaharNama</text>
+          </svg>
+        </a>
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links & CTA -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+          <ul class="navbar-nav align-items-lg-center me-lg-3 mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Tour Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="location.html">Locations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Transportation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Hotels</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center mt-2 mt-lg-0">
+            <a href="#book-now" class="btn btn-sunrise btn-book-now shadow-sm">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="py-5 bg-icy-blue">
+    <div class="container py-3">
+      <!-- Title Section -->
+      <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-dark mb-2">Contact Us</h1>
+        <p class="lead caption-text">We'd love to hear from you</p>
+      </div>
+
+      <!-- Content Row: Form & Info/FAQs -->
+      <div class="row g-4 align-items-start">
+        <!-- Left Column: Contact Form (col-md-7) -->
+        <div class="col-md-7">
+          <div class="contact-card p-4 p-lg-5">
+            <h3 class="fw-bold mb-4 text-dark">CONTACT FORM</h3>
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="name" class="form-label fw-semibold">Name</label>
+                  <input type="text" class="form-control form-control-lg fs-6" id="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="whatsapp" class="form-label fw-semibold">WhatsApp</label>
+                  <input type="tel" class="form-control form-control-lg fs-6" id="whatsapp" placeholder="e.g. +92 300 1234567" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="destination" class="form-label fw-semibold">Destination</label>
+                  <input type="text" class="form-control form-control-lg fs-6" id="destination" placeholder="e.g. Hunza / Skardu / Fairy Meadows" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="people" class="form-label fw-semibold">People</label>
+                  <input type="number" class="form-control form-control-lg fs-6" id="people" min="1" placeholder="Number of travelers" required>
+                </div>
+                <div class="col-sm-6">
+                  <label for="travelDate" class="form-label fw-semibold">Date</label>
+                  <input type="date" class="form-control form-control-lg fs-6" id="travelDate" required>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label fw-semibold">Message</label>
+                  <textarea class="form-control fs-6" id="message" rows="4" placeholder="Tell us more about your trip plans or any special requests..." required></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-sunrise btn-send-message w-100 fw-bold fs-5 text-uppercase tracking-wider shadow-sm">[ SEND MESSAGE ]</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Info & FAQs (col-md-5) -->
+        <div class="col-md-5">
+          <!-- First Card: CONTACT INFO -->
+          <div class="contact-card p-4 mb-4">
+            <h3 class="fw-bold mb-4">CONTACT INFO</h3>
+            
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 fs-3 text-success info-icon-wrapper">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+              <div>
+                <span class="info-label d-block">WhatsApp</span>
+                <span class="info-value">+92 34x XXX XXXX</span>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 fs-3 info-icon-wrapper">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div>
+                <span class="info-label d-block">Phone</span>
+                <span class="info-value">+92 34x XXX XXXX</span>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <div class="me-3 fs-3 info-icon-wrapper">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <span class="info-label d-block">Email</span>
+                <span class="info-value"><a href="mailto:hello@northern-trekspk.com">hello@northern-trekspk.com</a></span>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center mb-4">
+              <div class="me-3 fs-3 info-icon-wrapper">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div>
+                <span class="info-label d-block">Timings</span>
+                <span class="info-value">9am - 8pm Daily</span>
+              </div>
+            </div>
+
+            <div class="whatsapp-note text-center">
+              * Quick response on WhatsApp preferred *
+            </div>
+          </div>
+
+          <!-- Second Card: FAQ Accordion -->
+          <div class="contact-card p-4">
+            <h3 class="fw-bold mb-3 text-dark">FAQ</h3>
+            <div class="accordion accordion-flush" id="faqAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqOneHeading">
+                  <button class="accordion-button collapsed fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="false" aria-controls="faqOne">
+                    How soon will we reply?
+                  </button>
+                </h2>
+                <div id="faqOne" class="accordion-collapse collapse" aria-labelledby="faqOneHeading" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    Usually within 2 to 4 hours during business hours (9am - 8pm Daily). For urgent booking queries, reach out directly via WhatsApp for an immediate response!
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqTwoHeading">
+                  <button class="accordion-button collapsed fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                    Do you offer custom itineraries?
+                  </button>
+                </h2>
+                <div id="faqTwo" class="accordion-collapse collapse" aria-labelledby="faqTwoHeading" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    Yes, absolutely! We tailor private tours, group packages, luxury stays, camping, and transport specifically to your travel dates and budget.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqThreeHeading">
+                  <button class="accordion-button collapsed fw-semibold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                    Payment & Booking?
+                  </button>
+                </h2>
+                <div id="faqThree" class="accordion-collapse collapse" aria-labelledby="faqThreeHeading" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    A 30% advance deposit secures your booking and reservations. The remaining balance can be cleared before or upon arrival via bank transfer or cash.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Mountain Zigzag Divider -->
+  <div class="footer-zigzag-divider">
+    <svg viewBox="0 0 1200 60" preserveAspectRatio="none" class="zigzag-divider-svg" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="0,48 50,22 100,50 150,15 200,45 250,25 300,55 350,18 400,42 450,12 500,48 550,20 600,52 650,14 700,46 750,22 800,55 850,16 900,44 950,24 1000,50 1050,15 1100,45 1150,20 1200,48 1200,60 0,60" fill="#12181d"/>
+    </svg>
+  </div>
+
+  <!-- Footer -->
+  <footer class="theme-footer">
+    <div class="footer-inner-content">
+      <div class="container-fluid px-lg-5 px-4">
+        <div class="row g-4 align-items-start">
+          <!-- Column 1: Tagline & PaharNama Badge -->
+          <div class="col-lg-3 col-md-12 col-12 mb-3 mb-lg-0">
+            <p class="footer-tagline mb-3">Your guide to the mountains<br>of northern Pakistan.</p>
+            <a href="../index.html" class="d-inline-block footer-badge-link" aria-label="PaharNama Home">
+              <img src="../images/paharnama_badge.png" alt="PaharNama Badge" class="footer-brand-badge-img">
+            </a>
+          </div>
+
+          <!-- Column 2: EXPLORE -->
+          <div class="col-lg-2 col-md-3 col-6">
+            <h3 class="footer-col-heading">EXPLORE</h3>
+            <ul class="list-unstyled footer-menu mb-0">
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="#">Tour Packages</a></li>
+              <li><a href="#">Travellers Gallery</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: DESTINATIONS -->
+          <div class="col-lg-2 col-md-3 col-6">
+            <h3 class="footer-col-heading">DESTINATIONS</h3>
+            <ul class="list-unstyled footer-menu mb-0">
+              <li><a href="#">Gilgit</a></li>
+              <li><a href="#">Skardu</a></li>
+              <li><a href="#">Chitral</a></li>
+              <li><a href="location.html">Maps</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: PLAN YOUR TRIP -->
+          <div class="col-lg-2 col-md-3 col-6">
+            <h3 class="footer-col-heading">PLAN YOUR TRIP</h3>
+            <ul class="list-unstyled footer-menu mb-0">
+              <li><a href="#">Booking</a></li>
+              <li><a href="#">Transportation</a></li>
+              <li><a href="#">Hotels &amp; Affiliation</a></li>
+              <li><a href="#">Visa Guidelines</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: CONTACT -->
+          <div class="col-lg-3 col-md-3 col-6">
+            <h3 class="footer-col-heading">CONTACT</h3>
+            <ul class="list-unstyled footer-menu mb-0">
+              <li><a href="tel:+96631337283">+966 31337283</a></li>
+              <li><a href="mailto:support@paharnama.pk">support@paharnama.pk</a></li>
+              <li class="contact-address">Fast University, H-11,<br>Islamabad, Pakistan</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Copyright Line with horizontal divider -->
+        <div class="footer-divider-line mt-5 mb-3"></div>
+        <div class="footer-copyright-text pb-4">
+          &copy; 2026 PaharNama. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Contact Page JS -->
+  <script src="../js/Script1.js"></script>
+</body>
+</html>
